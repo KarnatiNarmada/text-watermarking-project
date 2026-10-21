@@ -1,0 +1,71 @@
+{
+  "seed": 2026,
+  "source": "Project Gutenberg plain-text UTF-8 editions",
+  "source_documents": 33,
+  "split_method": "Seeded shuffle of books; first 15 unmarked books -> calibration, rest -> evaluation. One watermark book -> calibration, two -> evaluation. All passages from a book share a set. Made before any detector scores were computed.",
+  "query_forgery_selection_method": "random.Random(2026).sample over the 10 evaluation watermark IDs, before any scoring",
+  "query_forgery_passages": [
+    "wm007",
+    "wm010",
+    "wm011",
+    "wm013",
+    "wm015"
+  ],
+  "summary": {
+    "calibration": {
+      "unmarked": 150,
+      "watermark": 5,
+      "unmarked_by_length": {
+        "short": 51,
+        "medium": 48,
+        "long": 51
+      },
+      "books": [
+        "A Tale of Two Cities",
+        "Adventures of Huckleberry Finn",
+        "Anna Karenina",
+        "Emma",
+        "Frankenstein",
+        "Jane Eyre",
+        "Oliver Twist",
+        "On the Origin of Species",
+        "Pride and Prejudice",
+        "Sense and Sensibility",
+        "The Adventures of Sherlock Holmes",
+        "The Count of Monte Cristo",
+        "The Picture of Dorian Gray",
+        "Walden",
+        "War and Peace",
+        "Wuthering Heights"
+      ]
+    },
+    "evaluation": {
+      "unmarked": 150,
+      "watermark": 10,
+      "unmarked_by_length": {
+        "short": 49,
+        "medium": 52,
+        "long": 49
+      },
+      "books": [
+        "Crime and Punishment",
+        "Dracula",
+        "Dubliners",
+        "Great Expectations",
+        "Gulliver's Travels",
+        "Heart of Darkness",
+        "Metamorphosis",
+        "Moby Dick",
+        "The Adventures of Tom Sawyer",
+        "The Great Gatsby",
+        "The Prince",
+        "The Strange Case of Dr Jekyll and Mr Hyde",
+        "The Three Musketeers",
+        "The Time Machine",
+        "The War of the Worlds",
+        "The Wealth of Nations",
+        "Treasure Island"
+      ]
+    }
+  }
+}

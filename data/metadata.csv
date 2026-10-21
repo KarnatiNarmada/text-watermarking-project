@@ -1,0 +1,316 @@
+id,collection,book_id,title,length_group,set,total_words,distinct_words,first_paragraph,last_paragraph,query_forgery
+u001,unmarked,1342,Pride and Prejudice,short,calibration,38,35,493,495,False
+u002,unmarked,1342,Pride and Prejudice,short,calibration,33,30,1430,1432,False
+u003,unmarked,1342,Pride and Prejudice,long,calibration,204,133,2367,2382,False
+u004,unmarked,1342,Pride and Prejudice,short,calibration,34,30,3304,3306,False
+u005,unmarked,1342,Pride and Prejudice,long,calibration,203,138,4241,4257,False
+u006,unmarked,1342,Pride and Prejudice,medium,calibration,104,77,5178,5185,False
+u007,unmarked,1342,Pride and Prejudice,medium,calibration,103,77,6115,6123,False
+u008,unmarked,1342,Pride and Prejudice,short,calibration,38,35,7052,7054,False
+u009,unmarked,1342,Pride and Prejudice,long,calibration,201,126,7989,8004,False
+u010,unmarked,1342,Pride and Prejudice,medium,calibration,102,74,8926,8933,False
+u011,unmarked,84,Frankenstein,short,calibration,39,34,295,297,False
+u012,unmarked,84,Frankenstein,medium,calibration,101,74,855,863,False
+u013,unmarked,84,Frankenstein,long,calibration,203,125,1415,1431,False
+u014,unmarked,84,Frankenstein,medium,calibration,100,67,1975,1982,False
+u015,unmarked,84,Frankenstein,short,calibration,40,31,2535,2537,False
+u016,unmarked,84,Frankenstein,short,calibration,34,28,3095,3097,False
+u017,unmarked,84,Frankenstein,medium,calibration,104,77,3655,3662,False
+u018,unmarked,84,Frankenstein,medium,calibration,104,75,4215,4223,False
+u019,unmarked,84,Frankenstein,long,calibration,209,117,4775,4789,False
+u020,unmarked,84,Frankenstein,long,calibration,205,118,5335,5350,False
+u021,unmarked,1661,The Adventures of Sherlock Holmes,long,calibration,204,126,385,400,False
+u022,unmarked,1661,The Adventures of Sherlock Holmes,short,calibration,37,30,1117,1119,False
+u023,unmarked,1661,The Adventures of Sherlock Holmes,short,calibration,37,35,1849,1851,False
+u024,unmarked,1661,The Adventures of Sherlock Holmes,short,calibration,30,27,2581,2582,False
+u025,unmarked,1661,The Adventures of Sherlock Holmes,long,calibration,201,121,3313,3327,False
+u026,unmarked,1661,The Adventures of Sherlock Holmes,long,calibration,210,135,4045,4060,False
+u027,unmarked,1661,The Adventures of Sherlock Holmes,medium,calibration,103,76,4777,4784,False
+u028,unmarked,1661,The Adventures of Sherlock Holmes,long,calibration,210,136,5509,5524,False
+u029,unmarked,1661,The Adventures of Sherlock Holmes,medium,calibration,102,69,6241,6248,False
+u030,unmarked,1661,The Adventures of Sherlock Holmes,medium,calibration,111,77,6973,6981,False
+u031,unmarked,2701,Moby Dick,short,evaluation,37,34,850,852,False
+u032,unmarked,2701,Moby Dick,long,evaluation,202,137,2465,2481,False
+u033,unmarked,2701,Moby Dick,medium,evaluation,106,76,4080,4088,False
+u034,unmarked,2701,Moby Dick,short,evaluation,35,30,5695,5697,False
+u035,unmarked,2701,Moby Dick,short,evaluation,34,30,7310,7312,False
+u036,unmarked,2701,Moby Dick,medium,evaluation,107,79,8925,8933,False
+u037,unmarked,2701,Moby Dick,long,evaluation,206,127,10540,10556,False
+u038,unmarked,2701,Moby Dick,long,evaluation,208,130,12155,12171,False
+u039,unmarked,2701,Moby Dick,short,evaluation,35,33,13770,13772,False
+u040,unmarked,2701,Moby Dick,medium,evaluation,109,79,15385,15393,False
+u041,unmarked,98,A Tale of Two Cities,long,calibration,211,131,514,530,False
+u042,unmarked,98,A Tale of Two Cities,short,calibration,40,35,1491,1493,False
+u043,unmarked,98,A Tale of Two Cities,long,calibration,200,126,2468,2483,False
+u044,unmarked,98,A Tale of Two Cities,short,calibration,35,31,3445,3447,False
+u045,unmarked,98,A Tale of Two Cities,medium,calibration,100,73,4422,4429,False
+u046,unmarked,98,A Tale of Two Cities,medium,calibration,103,70,5399,5406,False
+u047,unmarked,98,A Tale of Two Cities,medium,calibration,107,76,6376,6384,False
+u048,unmarked,98,A Tale of Two Cities,short,calibration,43,31,7353,7355,False
+u049,unmarked,98,A Tale of Two Cities,medium,calibration,104,72,8330,8337,False
+u050,unmarked,98,A Tale of Two Cities,long,calibration,209,118,9307,9323,False
+u051,unmarked,1260,Jane Eyre,short,calibration,39,35,705,707,False
+u052,unmarked,1260,Jane Eyre,long,calibration,212,136,2045,2061,False
+u053,unmarked,1260,Jane Eyre,short,calibration,32,30,3385,3387,False
+u054,unmarked,1260,Jane Eyre,short,calibration,37,34,4725,4727,False
+u055,unmarked,1260,Jane Eyre,long,calibration,203,132,6065,6080,False
+u056,unmarked,1260,Jane Eyre,long,calibration,203,129,7405,7419,False
+u057,unmarked,1260,Jane Eyre,long,calibration,207,117,8745,8761,False
+u058,unmarked,1260,Jane Eyre,medium,calibration,108,76,10085,10092,False
+u059,unmarked,1260,Jane Eyre,medium,calibration,101,75,11425,11432,False
+u060,unmarked,1260,Jane Eyre,medium,calibration,108,72,12765,12772,False
+u061,unmarked,768,Wuthering Heights,long,calibration,214,151,452,469,False
+u062,unmarked,768,Wuthering Heights,short,calibration,35,32,1311,1313,False
+u063,unmarked,768,Wuthering Heights,long,calibration,201,135,2170,2185,False
+u064,unmarked,768,Wuthering Heights,medium,calibration,103,75,3029,3037,False
+u065,unmarked,768,Wuthering Heights,long,calibration,200,137,3888,3902,False
+u066,unmarked,768,Wuthering Heights,short,calibration,34,30,4747,4749,False
+u067,unmarked,768,Wuthering Heights,short,calibration,36,29,5606,5608,False
+u068,unmarked,768,Wuthering Heights,medium,calibration,104,75,6465,6472,False
+u069,unmarked,768,Wuthering Heights,medium,calibration,105,84,7324,7332,False
+u070,unmarked,768,Wuthering Heights,short,calibration,40,34,8183,8185,False
+u071,unmarked,345,Dracula,medium,evaluation,107,77,580,586,False
+u072,unmarked,345,Dracula,short,evaluation,38,31,1682,1684,False
+u073,unmarked,345,Dracula,medium,evaluation,115,73,2784,2791,False
+u074,unmarked,345,Dracula,long,evaluation,204,126,3886,3900,False
+u075,unmarked,345,Dracula,short,evaluation,33,25,4988,4989,False
+u076,unmarked,345,Dracula,long,evaluation,202,112,6090,6103,False
+u077,unmarked,345,Dracula,medium,evaluation,111,80,7192,7199,False
+u078,unmarked,345,Dracula,long,evaluation,202,140,8294,8309,False
+u079,unmarked,345,Dracula,short,evaluation,38,34,9396,9398,False
+u080,unmarked,345,Dracula,medium,evaluation,110,76,10498,10505,False
+u081,unmarked,174,The Picture of Dorian Gray,medium,calibration,109,76,299,306,False
+u082,unmarked,174,The Picture of Dorian Gray,long,calibration,203,122,867,882,False
+u083,unmarked,174,The Picture of Dorian Gray,long,calibration,209,119,1435,1449,False
+u084,unmarked,174,The Picture of Dorian Gray,short,calibration,41,35,2003,2005,False
+u085,unmarked,174,The Picture of Dorian Gray,long,calibration,208,123,2571,2586,False
+u086,unmarked,174,The Picture of Dorian Gray,long,calibration,203,131,3139,3154,False
+u087,unmarked,174,The Picture of Dorian Gray,short,calibration,39,34,3707,3709,False
+u088,unmarked,174,The Picture of Dorian Gray,medium,calibration,113,74,4275,4282,False
+u089,unmarked,174,The Picture of Dorian Gray,medium,calibration,100,70,4843,4850,False
+u090,unmarked,174,The Picture of Dorian Gray,short,calibration,36,29,5411,5413,False
+u091,unmarked,76,Adventures of Huckleberry Finn,short,calibration,35,30,391,393,False
+u092,unmarked,76,Adventures of Huckleberry Finn,long,calibration,212,112,1135,1149,False
+u093,unmarked,76,Adventures of Huckleberry Finn,medium,calibration,101,71,1879,1886,False
+u094,unmarked,76,Adventures of Huckleberry Finn,short,calibration,31,25,2623,2624,False
+u095,unmarked,76,Adventures of Huckleberry Finn,long,calibration,201,123,3367,3381,False
+u096,unmarked,76,Adventures of Huckleberry Finn,short,calibration,41,33,4111,4113,False
+u097,unmarked,76,Adventures of Huckleberry Finn,short,calibration,35,31,4855,4857,False
+u098,unmarked,76,Adventures of Huckleberry Finn,medium,calibration,108,77,5599,5606,False
+u099,unmarked,76,Adventures of Huckleberry Finn,long,calibration,200,108,6343,6356,False
+u100,unmarked,76,Adventures of Huckleberry Finn,medium,calibration,105,72,7087,7094,False
+u101,unmarked,1400,Great Expectations,short,evaluation,40,35,690,692,False
+u102,unmarked,1400,Great Expectations,short,evaluation,39,35,2001,2003,False
+u103,unmarked,1400,Great Expectations,short,evaluation,36,32,3312,3314,False
+u104,unmarked,1400,Great Expectations,medium,evaluation,108,77,4623,4630,False
+u105,unmarked,1400,Great Expectations,long,evaluation,202,116,5934,5948,False
+u106,unmarked,1400,Great Expectations,long,evaluation,210,136,7245,7261,False
+u107,unmarked,1400,Great Expectations,long,evaluation,208,124,8556,8571,False
+u108,unmarked,1400,Great Expectations,medium,evaluation,108,76,9867,9875,False
+u109,unmarked,1400,Great Expectations,medium,evaluation,102,70,11178,11185,False
+u110,unmarked,1400,Great Expectations,medium,evaluation,103,73,12489,12496,False
+u111,unmarked,158,Emma,long,calibration,204,115,616,630,False
+u112,unmarked,158,Emma,medium,calibration,107,79,1786,1796,False
+u113,unmarked,158,Emma,long,calibration,211,114,2956,2970,False
+u114,unmarked,158,Emma,short,calibration,35,32,4126,4128,False
+u115,unmarked,158,Emma,short,calibration,39,31,5296,5298,False
+u116,unmarked,158,Emma,long,calibration,207,123,6466,6481,False
+u117,unmarked,158,Emma,medium,calibration,104,72,7636,7644,False
+u118,unmarked,158,Emma,long,calibration,207,133,8806,8823,False
+u119,unmarked,158,Emma,medium,calibration,111,76,9976,9984,False
+u120,unmarked,158,Emma,short,calibration,42,34,11146,11148,False
+u121,unmarked,205,Walden,long,calibration,203,122,448,465,False
+u122,unmarked,205,Walden,long,calibration,204,123,1300,1314,False
+u123,unmarked,205,Walden,short,calibration,40,33,2152,2154,False
+u124,unmarked,205,Walden,short,calibration,39,34,3004,3006,False
+u125,unmarked,205,Walden,long,calibration,211,139,3856,3872,False
+u126,unmarked,205,Walden,medium,calibration,111,81,4708,4716,False
+u127,unmarked,205,Walden,short,calibration,37,32,5560,5562,False
+u128,unmarked,205,Walden,short,calibration,37,31,6412,6414,False
+u129,unmarked,205,Walden,medium,calibration,104,77,7264,7271,False
+u130,unmarked,205,Walden,medium,calibration,109,77,8116,8124,False
+u131,unmarked,1232,The Prince,long,evaluation,201,124,197,212,False
+u132,unmarked,1232,The Prince,medium,evaluation,109,72,572,579,False
+u133,unmarked,1232,The Prince,long,evaluation,210,127,947,963,False
+u134,unmarked,1232,The Prince,short,evaluation,40,34,1322,1324,False
+u135,unmarked,1232,The Prince,long,evaluation,205,114,1697,1713,False
+u136,unmarked,1232,The Prince,medium,evaluation,100,66,2072,2079,False
+u137,unmarked,1232,The Prince,short,evaluation,37,33,2447,2449,False
+u138,unmarked,1232,The Prince,medium,evaluation,106,72,2822,2829,False
+u139,unmarked,1232,The Prince,medium,evaluation,106,71,3197,3205,False
+u140,unmarked,1232,The Prince,short,evaluation,35,31,3572,3574,False
+u141,unmarked,2554,Crime and Punishment,long,evaluation,210,124,785,801,False
+u142,unmarked,2554,Crime and Punishment,short,evaluation,36,28,2276,2278,False
+u143,unmarked,2554,Crime and Punishment,medium,evaluation,108,82,3767,3775,False
+u144,unmarked,2554,Crime and Punishment,long,evaluation,208,136,5258,5274,False
+u145,unmarked,2554,Crime and Punishment,short,evaluation,41,36,6749,6751,False
+u146,unmarked,2554,Crime and Punishment,long,evaluation,208,120,8240,8255,False
+u147,unmarked,2554,Crime and Punishment,short,evaluation,38,27,9731,9733,False
+u148,unmarked,2554,Crime and Punishment,medium,evaluation,107,75,11222,11230,False
+u149,unmarked,2554,Crime and Punishment,medium,evaluation,106,69,12713,12720,False
+u150,unmarked,2554,Crime and Punishment,long,evaluation,202,121,14204,14219,False
+u151,unmarked,120,Treasure Island,long,evaluation,201,129,247,261,False
+u152,unmarked,120,Treasure Island,long,evaluation,212,122,716,731,False
+u153,unmarked,120,Treasure Island,short,evaluation,40,29,1185,1187,False
+u154,unmarked,120,Treasure Island,long,evaluation,201,122,1654,1667,False
+u155,unmarked,120,Treasure Island,short,evaluation,30,27,2123,2124,False
+u156,unmarked,120,Treasure Island,medium,evaluation,107,78,2592,2599,False
+u157,unmarked,120,Treasure Island,short,evaluation,40,32,3061,3063,False
+u158,unmarked,120,Treasure Island,medium,evaluation,108,75,3530,3537,False
+u159,unmarked,120,Treasure Island,medium,evaluation,107,76,3999,4006,False
+u160,unmarked,120,Treasure Island,short,evaluation,35,31,4468,4470,False
+u161,unmarked,35,The Time Machine,long,evaluation,210,132,126,142,False
+u162,unmarked,35,The Time Machine,long,evaluation,202,123,367,381,False
+u163,unmarked,35,The Time Machine,medium,evaluation,110,83,608,616,False
+u164,unmarked,35,The Time Machine,medium,evaluation,101,67,849,856,False
+u165,unmarked,35,The Time Machine,short,evaluation,35,28,1090,1092,False
+u166,unmarked,35,The Time Machine,medium,evaluation,100,66,1331,1339,False
+u167,unmarked,35,The Time Machine,long,evaluation,210,134,1572,1589,False
+u168,unmarked,35,The Time Machine,short,evaluation,36,30,1813,1815,False
+u169,unmarked,35,The Time Machine,medium,evaluation,109,78,2054,2061,False
+u170,unmarked,35,The Time Machine,short,evaluation,36,31,2295,2297,False
+u171,unmarked,36,The War of the Worlds,long,evaluation,205,130,235,250,False
+u172,unmarked,36,The War of the Worlds,long,evaluation,212,127,683,699,False
+u173,unmarked,36,The War of the Worlds,short,evaluation,42,32,1131,1133,False
+u174,unmarked,36,The War of the Worlds,medium,evaluation,104,71,1579,1586,False
+u175,unmarked,36,The War of the Worlds,medium,evaluation,105,78,2027,2035,False
+u176,unmarked,36,The War of the Worlds,medium,evaluation,107,77,2475,2484,False
+u177,unmarked,36,The War of the Worlds,short,evaluation,37,30,2923,2925,False
+u178,unmarked,36,The War of the Worlds,long,evaluation,212,136,3371,3386,False
+u179,unmarked,36,The War of the Worlds,long,evaluation,211,121,3819,3834,False
+u180,unmarked,36,The War of the Worlds,short,evaluation,43,32,4267,4269,False
+u181,unmarked,219,Heart of Darkness,medium,evaluation,111,79,149,157,False
+u182,unmarked,219,Heart of Darkness,short,evaluation,37,32,433,435,False
+u183,unmarked,219,Heart of Darkness,short,evaluation,39,35,717,719,False
+u184,unmarked,219,Heart of Darkness,short,evaluation,41,35,1001,1003,False
+u185,unmarked,219,Heart of Darkness,long,evaluation,202,136,1285,1300,False
+u186,unmarked,219,Heart of Darkness,long,evaluation,208,131,1569,1584,False
+u187,unmarked,219,Heart of Darkness,medium,evaluation,108,76,1853,1861,False
+u188,unmarked,219,Heart of Darkness,short,evaluation,37,30,2137,2139,False
+u189,unmarked,219,Heart of Darkness,long,evaluation,210,127,2421,2436,False
+u190,unmarked,219,Heart of Darkness,medium,evaluation,108,71,2705,2713,False
+u191,unmarked,5200,Metamorphosis,medium,evaluation,109,77,84,92,False
+u192,unmarked,5200,Metamorphosis,medium,evaluation,110,72,244,251,False
+u193,unmarked,5200,Metamorphosis,short,evaluation,36,34,404,406,False
+u194,unmarked,5200,Metamorphosis,long,evaluation,211,121,564,579,False
+u195,unmarked,5200,Metamorphosis,long,evaluation,213,121,724,740,False
+u196,unmarked,5200,Metamorphosis,long,evaluation,204,118,884,898,False
+u197,unmarked,5200,Metamorphosis,short,evaluation,40,31,1044,1046,False
+u198,unmarked,5200,Metamorphosis,medium,evaluation,102,68,1204,1211,False
+u199,unmarked,5200,Metamorphosis,medium,evaluation,101,70,1364,1371,False
+u200,unmarked,5200,Metamorphosis,short,evaluation,37,31,1524,1526,False
+u201,unmarked,2814,Dubliners,short,evaluation,32,24,252,254,False
+u202,unmarked,2814,Dubliners,long,evaluation,202,112,730,744,False
+u203,unmarked,2814,Dubliners,short,evaluation,38,33,1208,1210,False
+u204,unmarked,2814,Dubliners,long,evaluation,211,117,1686,1703,False
+u205,unmarked,2814,Dubliners,short,evaluation,40,34,2164,2166,False
+u206,unmarked,2814,Dubliners,medium,evaluation,105,69,2642,2649,False
+u207,unmarked,2814,Dubliners,long,evaluation,204,123,3120,3136,False
+u208,unmarked,2814,Dubliners,medium,evaluation,106,72,3598,3606,False
+u209,unmarked,2814,Dubliners,long,evaluation,203,124,4076,4092,False
+u210,unmarked,2814,Dubliners,medium,evaluation,105,71,4554,4561,False
+u211,unmarked,1184,The Count of Monte Cristo,medium,calibration,103,67,1762,1769,False
+u212,unmarked,1184,The Count of Monte Cristo,long,calibration,204,129,5111,5126,False
+u213,unmarked,1184,The Count of Monte Cristo,long,calibration,201,127,8460,8475,False
+u214,unmarked,1184,The Count of Monte Cristo,medium,calibration,105,76,11809,11817,False
+u215,unmarked,1184,The Count of Monte Cristo,short,calibration,35,31,15158,15160,False
+u216,unmarked,1184,The Count of Monte Cristo,short,calibration,31,27,18507,18509,False
+u217,unmarked,1184,The Count of Monte Cristo,short,calibration,38,30,21856,21858,False
+u218,unmarked,1184,The Count of Monte Cristo,long,calibration,207,127,25205,25220,False
+u219,unmarked,1184,The Count of Monte Cristo,medium,calibration,111,82,28554,28562,False
+u220,unmarked,1184,The Count of Monte Cristo,short,calibration,38,33,31903,31905,False
+u221,unmarked,829,Gulliver's Travels,short,evaluation,36,31,413,415,False
+u222,unmarked,829,Gulliver's Travels,medium,evaluation,102,76,1199,1206,False
+u223,unmarked,829,Gulliver's Travels,medium,evaluation,102,74,1985,1992,False
+u224,unmarked,829,Gulliver's Travels,long,evaluation,202,134,2771,2786,False
+u225,unmarked,829,Gulliver's Travels,short,evaluation,36,30,3557,3559,False
+u226,unmarked,829,Gulliver's Travels,medium,evaluation,108,75,4343,4351,False
+u227,unmarked,829,Gulliver's Travels,short,evaluation,32,30,5129,5131,False
+u228,unmarked,829,Gulliver's Travels,medium,evaluation,102,71,5915,5922,False
+u229,unmarked,829,Gulliver's Travels,long,evaluation,210,137,6701,6717,False
+u230,unmarked,829,Gulliver's Travels,long,evaluation,211,132,7487,7504,False
+u231,unmarked,730,Oliver Twist,short,calibration,33,28,606,608,False
+u232,unmarked,730,Oliver Twist,long,calibration,200,140,1758,1773,False
+u233,unmarked,730,Oliver Twist,medium,calibration,109,68,2910,2918,False
+u234,unmarked,730,Oliver Twist,long,calibration,202,124,4062,4076,False
+u235,unmarked,730,Oliver Twist,long,calibration,204,122,5214,5229,False
+u236,unmarked,730,Oliver Twist,long,calibration,208,126,6366,6382,False
+u237,unmarked,730,Oliver Twist,medium,calibration,107,80,7518,7526,False
+u238,unmarked,730,Oliver Twist,short,calibration,39,32,8670,8672,False
+u239,unmarked,730,Oliver Twist,short,calibration,37,31,9822,9824,False
+u240,unmarked,730,Oliver Twist,medium,calibration,108,79,10974,10981,False
+u241,unmarked,1399,Anna Karenina,short,calibration,32,28,1358,1360,False
+u242,unmarked,1399,Anna Karenina,medium,calibration,111,78,3940,3949,False
+u243,unmarked,1399,Anna Karenina,medium,calibration,106,73,6522,6529,False
+u244,unmarked,1399,Anna Karenina,short,calibration,35,32,9104,9106,False
+u245,unmarked,1399,Anna Karenina,long,calibration,202,124,11686,11701,False
+u246,unmarked,1399,Anna Karenina,long,calibration,202,133,14268,14284,False
+u247,unmarked,1399,Anna Karenina,medium,calibration,112,79,16850,16858,False
+u248,unmarked,1399,Anna Karenina,short,calibration,30,24,19432,19434,False
+u249,unmarked,1399,Anna Karenina,long,calibration,200,116,22014,22032,False
+u250,unmarked,1399,Anna Karenina,short,calibration,36,33,24596,24598,False
+u251,unmarked,1257,The Three Musketeers,long,evaluation,204,123,865,880,False
+u252,unmarked,1257,The Three Musketeers,medium,evaluation,107,74,2508,2516,False
+u253,unmarked,1257,The Three Musketeers,short,evaluation,35,28,4151,4153,False
+u254,unmarked,1257,The Three Musketeers,long,evaluation,207,122,5794,5810,False
+u255,unmarked,1257,The Three Musketeers,short,evaluation,31,27,7437,7439,False
+u256,unmarked,1257,The Three Musketeers,medium,evaluation,101,70,9080,9087,False
+u257,unmarked,1257,The Three Musketeers,short,evaluation,37,30,10723,10725,False
+u258,unmarked,1257,The Three Musketeers,long,evaluation,202,128,12366,12383,False
+u259,unmarked,1257,The Three Musketeers,medium,evaluation,101,71,14009,14017,False
+u260,unmarked,1257,The Three Musketeers,medium,evaluation,111,76,15652,15660,False
+u261,unmarked,1228,On the Origin of Species,medium,calibration,106,76,639,647,False
+u262,unmarked,1228,On the Origin of Species,long,calibration,203,120,1854,1870,False
+u263,unmarked,1228,On the Origin of Species,short,calibration,36,29,3069,3071,False
+u264,unmarked,1228,On the Origin of Species,short,calibration,33,27,4284,4286,False
+u265,unmarked,1228,On the Origin of Species,long,calibration,202,116,5499,5516,False
+u266,unmarked,1228,On the Origin of Species,short,calibration,37,29,6714,6716,False
+u267,unmarked,1228,On the Origin of Species,long,calibration,210,120,7929,7946,False
+u268,unmarked,1228,On the Origin of Species,long,calibration,208,126,9144,9161,False
+u269,unmarked,1228,On the Origin of Species,medium,calibration,112,74,10359,10368,False
+u270,unmarked,1228,On the Origin of Species,medium,calibration,113,75,11574,11582,False
+u271,unmarked,3300,The Wealth of Nations,long,evaluation,207,76,1505,1520,False
+u272,unmarked,3300,The Wealth of Nations,long,evaluation,208,128,4364,4380,False
+u273,unmarked,3300,The Wealth of Nations,long,evaluation,209,105,7223,7238,False
+u274,unmarked,3300,The Wealth of Nations,medium,evaluation,101,56,10082,10089,False
+u275,unmarked,3300,The Wealth of Nations,short,evaluation,42,36,12941,12943,False
+u276,unmarked,3300,The Wealth of Nations,short,evaluation,32,25,15800,15802,False
+u277,unmarked,3300,The Wealth of Nations,medium,evaluation,105,62,18659,18666,False
+u278,unmarked,3300,The Wealth of Nations,short,evaluation,41,34,21518,21520,False
+u279,unmarked,3300,The Wealth of Nations,short,evaluation,36,28,24377,24379,False
+u280,unmarked,3300,The Wealth of Nations,medium,evaluation,101,73,27236,27243,False
+u281,unmarked,2600,War and Peace,long,calibration,203,111,2205,2220,False
+u282,unmarked,2600,War and Peace,medium,calibration,103,80,6394,6402,False
+u283,unmarked,2600,War and Peace,medium,calibration,105,80,10583,10591,False
+u284,unmarked,2600,War and Peace,long,calibration,201,125,14772,14788,False
+u285,unmarked,2600,War and Peace,medium,calibration,110,78,18961,18970,False
+u286,unmarked,2600,War and Peace,short,calibration,34,26,23150,23152,False
+u287,unmarked,2600,War and Peace,short,calibration,34,28,27339,27341,False
+u288,unmarked,2600,War and Peace,long,calibration,205,118,31528,31542,False
+u289,unmarked,2600,War and Peace,short,calibration,36,28,35717,35719,False
+u290,unmarked,2600,War and Peace,medium,calibration,106,72,39906,39914,False
+u291,unmarked,64317,The Great Gatsby,short,evaluation,41,32,181,183,False
+u292,unmarked,64317,The Great Gatsby,long,evaluation,200,132,525,540,False
+u293,unmarked,64317,The Great Gatsby,medium,evaluation,100,70,869,876,False
+u294,unmarked,64317,The Great Gatsby,short,evaluation,35,33,1213,1215,False
+u295,unmarked,64317,The Great Gatsby,medium,evaluation,111,82,1557,1564,False
+u296,unmarked,64317,The Great Gatsby,long,evaluation,214,141,1901,1918,False
+u297,unmarked,64317,The Great Gatsby,long,evaluation,205,135,2245,2260,False
+u298,unmarked,64317,The Great Gatsby,long,evaluation,213,127,2589,2606,False
+u299,unmarked,64317,The Great Gatsby,short,evaluation,30,22,2933,2934,False
+u300,unmarked,64317,The Great Gatsby,medium,evaluation,106,79,3277,3285,False
+wm001,watermark,161,Sense and Sensibility,medium,calibration,112,82,468,476,False
+wm002,watermark,161,Sense and Sensibility,medium,calibration,100,74,2247,2254,False
+wm003,watermark,161,Sense and Sensibility,medium,calibration,107,82,4026,4034,False
+wm004,watermark,161,Sense and Sensibility,medium,calibration,108,75,5805,5813,False
+wm005,watermark,161,Sense and Sensibility,medium,calibration,102,71,7584,7591,False
+wm006,watermark,74,The Adventures of Tom Sawyer,medium,evaluation,102,72,261,269,False
+wm007,watermark,74,The Adventures of Tom Sawyer,medium,evaluation,110,71,1255,1262,True
+wm008,watermark,74,The Adventures of Tom Sawyer,medium,evaluation,104,72,2249,2257,False
+wm009,watermark,74,The Adventures of Tom Sawyer,medium,evaluation,101,77,3243,3251,False
+wm010,watermark,74,The Adventures of Tom Sawyer,medium,evaluation,111,70,4237,4245,True
+wm011,watermark,43,The Strange Case of Dr Jekyll and Mr Hyde,medium,evaluation,106,80,97,104,True
+wm012,watermark,43,The Strange Case of Dr Jekyll and Mr Hyde,medium,evaluation,112,81,468,476,False
+wm013,watermark,43,The Strange Case of Dr Jekyll and Mr Hyde,medium,evaluation,103,75,839,846,True
+wm014,watermark,43,The Strange Case of Dr Jekyll and Mr Hyde,medium,evaluation,106,73,1210,1217,False
+wm015,watermark,43,The Strange Case of Dr Jekyll and Mr Hyde,medium,evaluation,102,72,1581,1588,True
