@@ -73,17 +73,22 @@ def download_book(book_id):
         url = f"https://www.gutenberg.org/cache/epub/{book_id}/pg{book_id}.txt"
         req = urllib.request.Request(url, headers={"User-Agent": "course-project"})
         with urllib.request.urlopen(req, timeout=60) as resp:
-            data = resp.read().decode("utf-8-sig", errors="replace")
-        with open(path, "w", encoding="utf-8") as f:
+            data = resp.read()
+        with open(path, "wb") as f:          # save the exact bytes (no Windows line-ending change)
             f.write(data)
-    with open(path, encoding="utf-8") as f:
-        return f.read()
+    with open(path, "rb") as f:
+        data = f.read()
+    # Normalize line endings the same way on every operating system. "\r\r\n" can appear in
+    # copies cached by an older version of this script on Windows.
+    data = data.replace(b"\r\r\n", b"\n").replace(b"\r\n", b"\n").replace(b"\r", b"\n")
+    return data.decode("utf-8-sig", errors="replace")
 
 
 # ---------- 2. Clean into paragraphs ----------
 
 START_RE = re.compile(r"\*\*\*\s*START OF (THE|THIS) PROJECT GUTENBERG.*?\*\*\*", re.I | re.S)
 END_RE = re.compile(r"\*\*\*\s*END OF (THE|THIS) PROJECT GUTENBERG", re.I)
+ITALIC_RE = re.compile(r"(?<!\w)_([^_\n]+?)_(?!\w)")
 HEADING_RE = re.compile(r"^(chapter|book|part|volume|letter|section|act|scene|stave)\b", re.I)
 
 
@@ -112,25 +117,27 @@ def is_prose(par):
 
 
 def paragraphs(text):
-    body = strip_gutenberg(text).replace("\r\n", "\n")
-    blocks = re.split(r"\n\s*\n", body)
+    body = strip_gutenberg(text)
+    blocks = re.split(r"\n[ \t]*\n", body)
     pars = [" ".join(b.split()) for b in blocks]   # join wrapped lines into one line
+    pars = [ITALIC_RE.sub(r"\1", p) for p in pars]  # _word_ (Gutenberg italics) -> word
     return [p for p in pars if is_prose(p)]
 
 
 # ---------- 3. Cut passages ----------
 
-def find_passage(pars, start, stop, lo, hi):
-    """Find consecutive whole paragraphs in pars[start:stop] with lo..hi words.
+def find_passage(pars, start, stop, lo, hi, used):
+    """Find consecutive whole paragraphs in pars[start:stop] with lo..hi words,
+    not touching any paragraph index in `used`.
 
     Returns (first_index, last_index_exclusive, text) or None.
     """
     for i in range(start, stop):
         count, j = 0, i
-        while j < stop and count < lo:
+        while j < stop and count < lo and j not in used:
             count += len(tokenize(pars[j]))
             j += 1
-        if lo <= count <= hi:
+        if lo <= count <= hi and not used.intersection(range(i, j)):
             return i, j, "\n\n".join(pars[i:j])
     return None
 
@@ -141,13 +148,17 @@ def cut_passages(pars, groups):
     skip = n // 20                      # skip the first 5% (front matter, prefaces)
     usable = n - skip
     size = usable // len(groups)
-    out = []
+    out, used = [], set()
     for k, group in enumerate(groups):
         start, stop = skip + k * size, skip + (k + 1) * size
         lo, hi = LENGTH_GROUPS[group]
-        found = find_passage(pars, start, stop, lo, hi)
+        found = find_passage(pars, start, stop, lo, hi, used)
         if found is None:
-            raise RuntimeError(f"No {group} passage found in slice {k}; try another book.")
+            # This section has no fit (e.g. very long paragraphs): search the rest of the book.
+            found = find_passage(pars, skip, n, lo, hi, used)
+        if found is None:
+            raise RuntimeError(f"No {group} passage found anywhere; try another book.")
+        used.update(range(found[0], found[1]))
         out.append((group, *found))
     return out
 
