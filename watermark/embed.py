@@ -25,7 +25,11 @@ from detector.scoring import WORD_RE, load_key, normalize_text, score, tokenize
 from watermark.changes import changed_words
 
 LOG = os.path.join("results", "watermark_log.csv")
-SENTENCE_RE = re.compile(r"(?<=[.!?\"'”])\s+(?=[A-Z\"'“])")
+# Split after . ! ? (or a closing quote), but not after titles such as "Mrs." or "Dr.".
+SENTENCE_RE = re.compile(
+    r"(?<!\bMr\.)(?<!\bMrs\.)(?<!\bMs\.)(?<!\bDr\.)(?<!\bSt\.)(?<!\bMessrs\.)"
+    r"(?<=[.!?\"'”])\s+(?=[A-Z\"'“])"
+)
 MAX_SUGGESTIONS = 4
 
 
