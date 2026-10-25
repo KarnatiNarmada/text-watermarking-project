@@ -3,9 +3,9 @@
   "key_fingerprint": "80a0d545e012",
   "passages": 150,
   "green_fraction": {
-    "min": 0.2903,
-    "median": 0.5239,
-    "max": 0.7143
+    "min": 0.3333,
+    "median": 0.53635,
+    "max": 0.75
   },
   "tested_by_length": {
     "short": 51,
@@ -14,32 +14,32 @@
   },
   "flagged": {
     "0.55": {
-      "short": 22,
-      "medium": 15,
-      "long": 20,
-      "all": 57,
-      "rate": 0.38
+      "short": 19,
+      "medium": 22,
+      "long": 22,
+      "all": 63,
+      "rate": 0.42
     },
     "0.60": {
-      "short": 13,
-      "medium": 5,
-      "long": 4,
-      "all": 22,
-      "rate": 0.1467
+      "short": 6,
+      "medium": 8,
+      "long": 5,
+      "all": 19,
+      "rate": 0.1267
     },
     "0.65": {
-      "short": 6,
-      "medium": 3,
-      "long": 1,
-      "all": 10,
-      "rate": 0.0667
+      "short": 3,
+      "medium": 0,
+      "long": 2,
+      "all": 5,
+      "rate": 0.0333
     },
     "0.70": {
-      "short": 1,
+      "short": 2,
       "medium": 0,
       "long": 0,
-      "all": 1,
-      "rate": 0.0067
+      "all": 2,
+      "rate": 0.0133
     }
   }
 }

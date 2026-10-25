@@ -1,151 +1,151 @@
 id,title,length_group,green_fraction,green_count,total_words,distinct_words,flagged_0.55,flagged_0.60,flagged_0.65,flagged_0.70
-u001,Pride and Prejudice,short,0.5789,22,38,35,True,False,False,False
-u002,Pride and Prejudice,short,0.6364,21,33,30,True,True,False,False
-u003,Pride and Prejudice,long,0.5686,116,204,133,True,False,False,False
-u004,Pride and Prejudice,short,0.6765,23,34,30,True,True,True,False
-u005,Pride and Prejudice,long,0.5222,106,203,138,False,False,False,False
-u006,Pride and Prejudice,medium,0.5673,59,104,77,True,False,False,False
-u007,Pride and Prejudice,medium,0.6699,69,103,77,True,True,True,False
-u008,Pride and Prejudice,short,0.6316,24,38,35,True,True,False,False
-u009,Pride and Prejudice,long,0.5672,114,201,126,True,False,False,False
-u010,Pride and Prejudice,medium,0.5392,55,102,74,False,False,False,False
-u011,Frankenstein,short,0.4872,19,39,34,False,False,False,False
-u012,Frankenstein,medium,0.4752,48,101,74,False,False,False,False
-u013,Frankenstein,long,0.5468,111,203,125,False,False,False,False
-u014,Frankenstein,medium,0.51,51,100,67,False,False,False,False
-u015,Frankenstein,short,0.575,23,40,31,True,False,False,False
-u016,Frankenstein,short,0.5294,18,34,28,False,False,False,False
-u017,Frankenstein,medium,0.4712,49,104,77,False,False,False,False
-u018,Frankenstein,medium,0.4423,46,104,75,False,False,False,False
-u019,Frankenstein,long,0.5263,110,209,117,False,False,False,False
-u020,Frankenstein,long,0.5073,104,205,118,False,False,False,False
-u021,The Adventures of Sherlock Holmes,long,0.4608,94,204,126,False,False,False,False
-u022,The Adventures of Sherlock Holmes,short,0.5135,19,37,30,False,False,False,False
-u023,The Adventures of Sherlock Holmes,short,0.5135,19,37,35,False,False,False,False
-u024,The Adventures of Sherlock Holmes,short,0.5,15,30,27,False,False,False,False
-u025,The Adventures of Sherlock Holmes,long,0.597,120,201,121,True,False,False,False
-u026,The Adventures of Sherlock Holmes,long,0.5429,114,210,135,False,False,False,False
-u027,The Adventures of Sherlock Holmes,medium,0.5146,53,103,76,False,False,False,False
-u028,The Adventures of Sherlock Holmes,long,0.5619,118,210,136,True,False,False,False
-u029,The Adventures of Sherlock Holmes,medium,0.5588,57,102,69,True,False,False,False
-u030,The Adventures of Sherlock Holmes,medium,0.4685,52,111,77,False,False,False,False
-u041,A Tale of Two Cities,long,0.5687,120,211,131,True,False,False,False
-u042,A Tale of Two Cities,short,0.525,21,40,35,False,False,False,False
-u043,A Tale of Two Cities,long,0.485,97,200,126,False,False,False,False
-u044,A Tale of Two Cities,short,0.6286,22,35,31,True,True,False,False
-u045,A Tale of Two Cities,medium,0.57,57,100,73,True,False,False,False
-u046,A Tale of Two Cities,medium,0.5243,54,103,70,False,False,False,False
-u047,A Tale of Two Cities,medium,0.514,55,107,76,False,False,False,False
-u048,A Tale of Two Cities,short,0.6512,28,43,31,True,True,True,False
-u049,A Tale of Two Cities,medium,0.5192,54,104,72,False,False,False,False
-u050,A Tale of Two Cities,long,0.5263,110,209,118,False,False,False,False
-u051,Jane Eyre,short,0.6667,26,39,35,True,True,True,False
-u052,Jane Eyre,long,0.4717,100,212,136,False,False,False,False
-u053,Jane Eyre,short,0.5625,18,32,30,True,False,False,False
-u054,Jane Eyre,short,0.5135,19,37,34,False,False,False,False
-u055,Jane Eyre,long,0.5764,117,203,132,True,False,False,False
-u056,Jane Eyre,long,0.4828,98,203,129,False,False,False,False
-u057,Jane Eyre,long,0.5652,117,207,117,True,False,False,False
-u058,Jane Eyre,medium,0.4259,46,108,76,False,False,False,False
-u059,Jane Eyre,medium,0.4752,48,101,75,False,False,False,False
-u060,Jane Eyre,medium,0.463,50,108,72,False,False,False,False
-u061,Wuthering Heights,long,0.5421,116,214,151,False,False,False,False
-u062,Wuthering Heights,short,0.4857,17,35,32,False,False,False,False
-u063,Wuthering Heights,long,0.5622,113,201,135,True,False,False,False
-u064,Wuthering Heights,medium,0.5825,60,103,75,True,False,False,False
-u065,Wuthering Heights,long,0.555,111,200,137,True,False,False,False
-u066,Wuthering Heights,short,0.4118,14,34,30,False,False,False,False
-u067,Wuthering Heights,short,0.4722,17,36,29,False,False,False,False
-u068,Wuthering Heights,medium,0.5,52,104,75,False,False,False,False
-u069,Wuthering Heights,medium,0.5238,55,105,84,False,False,False,False
-u070,Wuthering Heights,short,0.5,20,40,34,False,False,False,False
-u081,The Picture of Dorian Gray,medium,0.4679,51,109,76,False,False,False,False
-u082,The Picture of Dorian Gray,long,0.5271,107,203,122,False,False,False,False
-u083,The Picture of Dorian Gray,long,0.4354,91,209,119,False,False,False,False
-u084,The Picture of Dorian Gray,short,0.4146,17,41,35,False,False,False,False
-u085,The Picture of Dorian Gray,long,0.4375,91,208,123,False,False,False,False
-u086,The Picture of Dorian Gray,long,0.4877,99,203,131,False,False,False,False
-u087,The Picture of Dorian Gray,short,0.6154,24,39,34,True,True,False,False
-u088,The Picture of Dorian Gray,medium,0.5044,57,113,74,False,False,False,False
-u089,The Picture of Dorian Gray,medium,0.48,48,100,70,False,False,False,False
-u090,The Picture of Dorian Gray,short,0.6111,22,36,29,True,True,False,False
-u091,Adventures of Huckleberry Finn,short,0.4571,16,35,30,False,False,False,False
-u092,Adventures of Huckleberry Finn,long,0.4953,105,212,112,False,False,False,False
-u093,Adventures of Huckleberry Finn,medium,0.4455,45,101,71,False,False,False,False
-u094,Adventures of Huckleberry Finn,short,0.5161,16,31,25,False,False,False,False
-u095,Adventures of Huckleberry Finn,long,0.5473,110,201,123,False,False,False,False
-u096,Adventures of Huckleberry Finn,short,0.3902,16,41,33,False,False,False,False
-u097,Adventures of Huckleberry Finn,short,0.5429,19,35,31,False,False,False,False
-u098,Adventures of Huckleberry Finn,medium,0.5185,56,108,77,False,False,False,False
-u099,Adventures of Huckleberry Finn,long,0.435,87,200,108,False,False,False,False
-u100,Adventures of Huckleberry Finn,medium,0.4476,47,105,72,False,False,False,False
-u111,Emma,long,0.5784,118,204,115,True,False,False,False
-u112,Emma,medium,0.5794,62,107,79,True,False,False,False
-u113,Emma,long,0.4976,105,211,114,False,False,False,False
-u114,Emma,short,0.7143,25,35,32,True,True,True,True
-u115,Emma,short,0.4359,17,39,31,False,False,False,False
-u116,Emma,long,0.5749,119,207,123,True,False,False,False
-u117,Emma,medium,0.5192,54,104,72,False,False,False,False
-u118,Emma,long,0.5556,115,207,133,True,False,False,False
-u119,Emma,medium,0.4595,51,111,76,False,False,False,False
-u120,Emma,short,0.5238,22,42,34,False,False,False,False
-u121,Walden,long,0.5025,102,203,122,False,False,False,False
-u122,Walden,long,0.4902,100,204,123,False,False,False,False
-u123,Walden,short,0.5,20,40,33,False,False,False,False
-u124,Walden,short,0.6667,26,39,34,True,True,True,False
-u125,Walden,long,0.5213,110,211,139,False,False,False,False
-u126,Walden,medium,0.5676,63,111,81,True,False,False,False
-u127,Walden,short,0.5676,21,37,32,True,False,False,False
-u128,Walden,short,0.5946,22,37,31,True,False,False,False
-u129,Walden,medium,0.4808,50,104,77,False,False,False,False
-u130,Walden,medium,0.4587,50,109,77,False,False,False,False
-u211,The Count of Monte Cristo,medium,0.466,48,103,67,False,False,False,False
-u212,The Count of Monte Cristo,long,0.5539,113,204,129,True,False,False,False
-u213,The Count of Monte Cristo,long,0.5224,105,201,127,False,False,False,False
-u214,The Count of Monte Cristo,medium,0.5238,55,105,76,False,False,False,False
-u215,The Count of Monte Cristo,short,0.4,14,35,31,False,False,False,False
-u216,The Count of Monte Cristo,short,0.2903,9,31,27,False,False,False,False
-u217,The Count of Monte Cristo,short,0.5263,20,38,30,False,False,False,False
-u218,The Count of Monte Cristo,long,0.5314,110,207,127,False,False,False,False
-u219,The Count of Monte Cristo,medium,0.6757,75,111,82,True,True,True,False
-u220,The Count of Monte Cristo,short,0.6053,23,38,33,True,True,False,False
-u231,Oliver Twist,short,0.5152,17,33,28,False,False,False,False
-u232,Oliver Twist,long,0.565,113,200,140,True,False,False,False
-u233,Oliver Twist,medium,0.5505,60,109,68,True,False,False,False
-u234,Oliver Twist,long,0.5099,103,202,124,False,False,False,False
-u235,Oliver Twist,long,0.6373,130,204,122,True,True,False,False
-u236,Oliver Twist,long,0.524,109,208,126,False,False,False,False
-u237,Oliver Twist,medium,0.5888,63,107,80,True,False,False,False
-u238,Oliver Twist,short,0.5385,21,39,32,False,False,False,False
-u239,Oliver Twist,short,0.6486,24,37,31,True,True,False,False
-u240,Oliver Twist,medium,0.4722,51,108,79,False,False,False,False
-u241,Anna Karenina,short,0.5,16,32,28,False,False,False,False
-u242,Anna Karenina,medium,0.5766,64,111,78,True,False,False,False
-u243,Anna Karenina,medium,0.6226,66,106,73,True,True,False,False
-u244,Anna Karenina,short,0.5143,18,35,32,False,False,False,False
-u245,Anna Karenina,long,0.4752,96,202,124,False,False,False,False
-u246,Anna Karenina,long,0.5396,109,202,133,False,False,False,False
-u247,Anna Karenina,medium,0.4911,55,112,79,False,False,False,False
-u248,Anna Karenina,short,0.6,18,30,24,True,False,False,False
-u249,Anna Karenina,long,0.425,85,200,116,False,False,False,False
-u250,Anna Karenina,short,0.4722,17,36,33,False,False,False,False
-u261,On the Origin of Species,medium,0.4811,51,106,76,False,False,False,False
-u262,On the Origin of Species,long,0.5961,121,203,120,True,False,False,False
-u263,On the Origin of Species,short,0.5833,21,36,29,True,False,False,False
-u264,On the Origin of Species,short,0.6667,22,33,27,True,True,True,False
-u265,On the Origin of Species,long,0.505,102,202,116,False,False,False,False
-u266,On the Origin of Species,short,0.5405,20,37,29,False,False,False,False
-u267,On the Origin of Species,long,0.6524,137,210,120,True,True,True,False
-u268,On the Origin of Species,long,0.6154,128,208,126,True,True,False,False
-u269,On the Origin of Species,medium,0.5893,66,112,74,True,False,False,False
-u270,On the Origin of Species,medium,0.469,53,113,75,False,False,False,False
-u281,War and Peace,long,0.4384,89,203,111,False,False,False,False
-u282,War and Peace,medium,0.6117,63,103,80,True,True,False,False
-u283,War and Peace,medium,0.4667,49,105,80,False,False,False,False
-u284,War and Peace,long,0.6219,125,201,125,True,True,False,False
-u285,War and Peace,medium,0.5091,56,110,78,False,False,False,False
-u286,War and Peace,short,0.4706,16,34,26,False,False,False,False
-u287,War and Peace,short,0.5588,19,34,28,True,False,False,False
-u288,War and Peace,long,0.5951,122,205,118,True,False,False,False
-u289,War and Peace,short,0.5556,20,36,28,True,False,False,False
-u290,War and Peace,medium,0.6604,70,106,72,True,True,True,False
+u001,Pride and Prejudice,short,0.4595,34,74,59,False,False,False,False
+u002,Pride and Prejudice,short,0.4444,16,36,31,False,False,False,False
+u003,Pride and Prejudice,long,0.5673,194,342,200,True,False,False,False
+u004,Pride and Prejudice,short,0.525,21,40,37,False,False,False,False
+u005,Pride and Prejudice,long,0.5736,148,258,149,True,False,False,False
+u006,Pride and Prejudice,medium,0.5517,80,145,92,True,False,False,False
+u007,Pride and Prejudice,medium,0.4966,73,147,103,False,False,False,False
+u008,Pride and Prejudice,short,0.6613,41,62,46,True,True,True,False
+u009,Pride and Prejudice,long,0.5142,127,247,146,False,False,False,False
+u010,Pride and Prejudice,medium,0.487,56,115,76,False,False,False,False
+u011,Frankenstein,short,0.4324,16,37,30,False,False,False,False
+u012,Frankenstein,medium,0.5503,93,169,103,True,False,False,False
+u013,Frankenstein,long,0.5502,126,229,141,True,False,False,False
+u014,Frankenstein,medium,0.5811,86,148,109,True,False,False,False
+u015,Frankenstein,short,0.5849,31,53,47,True,False,False,False
+u016,Frankenstein,short,0.4324,16,37,31,False,False,False,False
+u017,Frankenstein,medium,0.5309,103,194,121,False,False,False,False
+u018,Frankenstein,medium,0.5736,113,197,119,True,False,False,False
+u019,Frankenstein,long,0.4673,100,214,125,False,False,False,False
+u020,Frankenstein,long,0.5172,135,261,152,False,False,False,False
+u021,The Adventures of Sherlock Holmes,long,0.4645,98,211,135,False,False,False,False
+u022,The Adventures of Sherlock Holmes,short,0.55,22,40,36,False,False,False,False
+u023,The Adventures of Sherlock Holmes,short,0.6351,47,74,53,True,True,False,False
+u024,The Adventures of Sherlock Holmes,short,0.4688,15,32,25,False,False,False,False
+u025,The Adventures of Sherlock Holmes,long,0.5438,180,331,193,False,False,False,False
+u026,The Adventures of Sherlock Holmes,long,0.5787,147,254,160,True,False,False,False
+u027,The Adventures of Sherlock Holmes,medium,0.6471,88,136,91,True,True,False,False
+u028,The Adventures of Sherlock Holmes,long,0.5357,135,252,157,False,False,False,False
+u029,The Adventures of Sherlock Holmes,medium,0.5714,76,133,94,True,False,False,False
+u030,The Adventures of Sherlock Holmes,medium,0.6291,95,151,94,True,True,False,False
+u041,A Tale of Two Cities,long,0.5066,116,229,149,False,False,False,False
+u042,A Tale of Two Cities,short,0.5152,17,33,27,False,False,False,False
+u043,A Tale of Two Cities,long,0.5556,125,225,129,True,False,False,False
+u044,A Tale of Two Cities,short,0.4878,20,41,37,False,False,False,False
+u045,A Tale of Two Cities,medium,0.5308,69,130,86,False,False,False,False
+u046,A Tale of Two Cities,medium,0.5407,93,172,100,False,False,False,False
+u047,A Tale of Two Cities,medium,0.5437,56,103,68,False,False,False,False
+u048,A Tale of Two Cities,short,0.5,33,66,51,False,False,False,False
+u049,A Tale of Two Cities,medium,0.6017,71,118,86,True,True,False,False
+u050,A Tale of Two Cities,long,0.5263,120,228,143,False,False,False,False
+u051,Jane Eyre,short,0.5294,18,34,30,False,False,False,False
+u052,Jane Eyre,long,0.5534,114,206,136,True,False,False,False
+u053,Jane Eyre,short,0.4407,26,59,49,False,False,False,False
+u054,Jane Eyre,short,0.537,29,54,47,False,False,False,False
+u055,Jane Eyre,long,0.6047,130,215,130,True,True,False,False
+u056,Jane Eyre,long,0.4632,107,231,136,False,False,False,False
+u057,Jane Eyre,long,0.4709,105,223,136,False,False,False,False
+u058,Jane Eyre,medium,0.6028,85,141,96,True,True,False,False
+u059,Jane Eyre,medium,0.5439,62,114,85,False,False,False,False
+u060,Jane Eyre,medium,0.5273,58,110,82,False,False,False,False
+u061,Wuthering Heights,long,0.5581,120,215,140,True,False,False,False
+u062,Wuthering Heights,short,0.5652,26,46,37,True,False,False,False
+u063,Wuthering Heights,long,0.5084,151,297,199,False,False,False,False
+u064,Wuthering Heights,medium,0.5135,57,111,84,False,False,False,False
+u065,Wuthering Heights,long,0.5833,126,216,126,True,False,False,False
+u066,Wuthering Heights,short,0.3333,10,30,26,False,False,False,False
+u067,Wuthering Heights,short,0.3774,20,53,45,False,False,False,False
+u068,Wuthering Heights,medium,0.5312,68,128,90,False,False,False,False
+u069,Wuthering Heights,medium,0.5615,105,187,127,True,False,False,False
+u070,Wuthering Heights,short,0.4265,29,68,51,False,False,False,False
+u081,The Picture of Dorian Gray,medium,0.481,76,158,99,False,False,False,False
+u082,The Picture of Dorian Gray,long,0.5649,222,393,224,True,False,False,False
+u083,The Picture of Dorian Gray,long,0.45,108,240,140,False,False,False,False
+u084,The Picture of Dorian Gray,short,0.4865,18,37,27,False,False,False,False
+u085,The Picture of Dorian Gray,long,0.5595,127,227,156,True,False,False,False
+u086,The Picture of Dorian Gray,long,0.521,124,238,133,False,False,False,False
+u087,The Picture of Dorian Gray,short,0.45,18,40,35,False,False,False,False
+u088,The Picture of Dorian Gray,medium,0.534,55,103,75,False,False,False,False
+u089,The Picture of Dorian Gray,medium,0.5816,82,141,108,True,False,False,False
+u090,The Picture of Dorian Gray,short,0.5672,38,67,55,True,False,False,False
+u091,Adventures of Huckleberry Finn,short,0.5882,30,51,34,True,False,False,False
+u092,Adventures of Huckleberry Finn,long,0.4921,124,252,132,False,False,False,False
+u093,Adventures of Huckleberry Finn,medium,0.5766,64,111,46,True,False,False,False
+u094,Adventures of Huckleberry Finn,short,0.6,24,40,34,True,False,False,False
+u095,Adventures of Huckleberry Finn,long,0.5182,171,330,190,False,False,False,False
+u096,Adventures of Huckleberry Finn,short,0.5536,31,56,41,True,False,False,False
+u097,Adventures of Huckleberry Finn,short,0.4026,31,77,49,False,False,False,False
+u098,Adventures of Huckleberry Finn,medium,0.3784,42,111,73,False,False,False,False
+u099,Adventures of Huckleberry Finn,long,0.5155,133,258,132,False,False,False,False
+u100,Adventures of Huckleberry Finn,medium,0.549,56,102,65,False,False,False,False
+u111,Emma,long,0.5684,133,234,140,True,False,False,False
+u112,Emma,medium,0.5766,64,111,77,True,False,False,False
+u113,Emma,long,0.5831,186,319,187,True,False,False,False
+u114,Emma,short,0.4762,20,42,38,False,False,False,False
+u115,Emma,short,0.5854,24,41,39,True,False,False,False
+u116,Emma,long,0.4723,111,235,139,False,False,False,False
+u117,Emma,medium,0.505,51,101,63,False,False,False,False
+u118,Emma,long,0.5973,132,221,135,True,False,False,False
+u119,Emma,medium,0.5256,82,156,104,False,False,False,False
+u120,Emma,short,0.641,25,39,36,True,True,False,False
+u121,Walden,long,0.4826,111,230,137,False,False,False,False
+u122,Walden,long,0.4903,127,259,164,False,False,False,False
+u123,Walden,short,0.4835,44,91,65,False,False,False,False
+u124,Walden,short,0.4915,29,59,52,False,False,False,False
+u125,Walden,long,0.5351,160,299,168,False,False,False,False
+u126,Walden,medium,0.6276,91,145,100,True,True,False,False
+u127,Walden,short,0.75,30,40,30,True,True,True,True
+u128,Walden,short,0.4697,31,66,52,False,False,False,False
+u129,Walden,medium,0.5679,92,162,104,True,False,False,False
+u130,Walden,medium,0.4634,76,164,97,False,False,False,False
+u211,The Count of Monte Cristo,medium,0.5083,61,120,90,False,False,False,False
+u212,The Count of Monte Cristo,long,0.6101,169,277,164,True,True,False,False
+u213,The Count of Monte Cristo,long,0.5,104,208,130,False,False,False,False
+u214,The Count of Monte Cristo,medium,0.5269,98,186,123,False,False,False,False
+u215,The Count of Monte Cristo,short,0.4493,31,69,51,False,False,False,False
+u216,The Count of Monte Cristo,short,0.5429,19,35,30,False,False,False,False
+u217,The Count of Monte Cristo,short,0.6053,46,76,61,True,True,False,False
+u218,The Count of Monte Cristo,long,0.4912,111,226,139,False,False,False,False
+u219,The Count of Monte Cristo,medium,0.4144,46,111,78,False,False,False,False
+u220,The Count of Monte Cristo,short,0.5729,55,96,66,True,False,False,False
+u231,Oliver Twist,short,0.549,28,51,37,False,False,False,False
+u232,Oliver Twist,long,0.601,125,208,136,True,True,False,False
+u233,Oliver Twist,medium,0.49,49,100,77,False,False,False,False
+u234,Oliver Twist,long,0.5844,135,231,134,True,False,False,False
+u235,Oliver Twist,long,0.6796,140,206,124,True,True,True,False
+u236,Oliver Twist,long,0.5019,130,259,161,False,False,False,False
+u237,Oliver Twist,medium,0.5,51,102,75,False,False,False,False
+u238,Oliver Twist,short,0.5926,32,54,44,True,False,False,False
+u239,Oliver Twist,short,0.4737,27,57,48,False,False,False,False
+u240,Oliver Twist,medium,0.4904,51,104,84,False,False,False,False
+u241,Anna Karenina,short,0.4321,35,81,54,False,False,False,False
+u242,Anna Karenina,medium,0.4854,50,103,77,False,False,False,False
+u243,Anna Karenina,medium,0.5439,62,114,80,False,False,False,False
+u244,Anna Karenina,short,0.4615,24,52,41,False,False,False,False
+u245,Anna Karenina,long,0.5469,169,309,158,False,False,False,False
+u246,Anna Karenina,long,0.4455,90,202,129,False,False,False,False
+u247,Anna Karenina,medium,0.5338,79,148,93,False,False,False,False
+u248,Anna Karenina,short,0.5672,38,67,49,True,False,False,False
+u249,Anna Karenina,long,0.5348,123,230,122,False,False,False,False
+u250,Anna Karenina,short,0.7368,28,38,27,True,True,True,True
+u261,On the Origin of Species,medium,0.5897,92,156,105,True,False,False,False
+u262,On the Origin of Species,long,0.6691,184,275,155,True,True,True,False
+u263,On the Origin of Species,short,0.5,29,58,41,False,False,False,False
+u264,On the Origin of Species,short,0.5263,20,38,35,False,False,False,False
+u265,On the Origin of Species,long,0.5342,211,395,199,False,False,False,False
+u266,On the Origin of Species,short,0.5802,47,81,65,True,False,False,False
+u267,On the Origin of Species,long,0.5771,131,227,117,True,False,False,False
+u268,On the Origin of Species,long,0.5588,209,374,195,True,False,False,False
+u269,On the Origin of Species,medium,0.5826,67,115,84,True,False,False,False
+u270,On the Origin of Species,medium,0.581,61,105,64,True,False,False,False
+u281,War and Peace,long,0.5446,116,213,138,False,False,False,False
+u282,War and Peace,medium,0.6238,63,101,73,True,True,False,False
+u283,War and Peace,medium,0.5833,112,192,118,True,False,False,False
+u284,War and Peace,long,0.4959,121,244,128,False,False,False,False
+u285,War and Peace,medium,0.6014,83,138,106,True,True,False,False
+u286,War and Peace,short,0.5625,18,32,28,True,False,False,False
+u287,War and Peace,short,0.4925,33,67,52,False,False,False,False
+u288,War and Peace,long,0.5708,133,233,144,True,False,False,False
+u289,War and Peace,short,0.5667,17,30,26,True,False,False,False
+u290,War and Peace,medium,0.6182,68,110,85,True,True,False,False
