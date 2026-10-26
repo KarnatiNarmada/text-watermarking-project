@@ -7,10 +7,12 @@ Works one sentence at a time. Red words are shown as [[word]], with numbered gre
 synonyms (already in the right form, e.g. "hesitated" for "paused"). At each sentence:
     1 3     apply suggestions 1 and 3
     e       rewrite the sentence yourself; you see its new score before accepting
+    ? w1 w2 check which words are green (works at every prompt, e.g. "? big great")
     Enter   keep the sentence and move on
     q       stop
-It stops at the target score or the time limit, whichever comes first, and always saves
-the BEST version. Every attempt (including failures) is saved and logged.
+After the last sentence it offers another pass over the passage. It stops at the target
+score or the time limit, whichever comes first, and always saves the BEST version.
+Every attempt (including failures) is saved and logged.
 
 Evaluation passages (wm006-wm015) must use the frozen settings in config.json.
 """
@@ -140,85 +142,114 @@ def main():
         text = join_passage(paras)
         return text, score(text, key, args.target)["green_fraction"]
 
-    print(f"\n{args.passage} ({set_name}) start score {start_score:.3f}, target {args.target}")
-    total_sents = sum(len(s) for s in paras)
-    done, stop = 0, False
-    for sents in paras:
-        for si, sent in enumerate(sents):
-            done += 1
-            text, now = current()
-            elapsed = (time.monotonic() - t0) / 60
-            if now >= args.target:
-                stop_reason, stop = "reached target", True
-                break
-            if elapsed >= args.minutes:
-                stop_reason, stop = "time limit", True
-                break
+    def ask(message):
+        """input() that also answers color checks: '? word1 word2'."""
+        while True:
+            reply = input(message).strip()
+            if not reply.startswith("?"):
+                return reply
+            for w in reply[1:].split():
+                toks = tokenize(w)
+                if toks:
+                    colors = ", ".join("green" if word_color(t, key) else "red" for t in toks)
+                    print(f"    {w}: {colors}")
 
-            print(f"\n--- Sentence {done}/{total_sents} | score {now:.3f} | "
-                  f"{args.minutes - elapsed:.1f} min left ---")
-            print(mark_red(sent, key))
-            options = []
-            for start, end, orig, norm, first in red_words(sent, key):
-                if orig[:1].isupper() and not first:
-                    continue                         # capitalized mid-sentence: a name
-                syns = [match_case(s, orig) for s in green_synonyms(norm, key, wordnet)]
-                if syns:
-                    labels = []
-                    for s in syns:
-                        options.append((start, end, orig, s))
-                        labels.append(f"{len(options)}) {s}")
-                    print(f"  {orig}: " + "  ".join(labels))
-            choice = input("Numbers to apply, e = rewrite, Enter = keep, q = stop: ").strip()
-            n_before = len(edits)
+    def edit_sentence(sents, si, now, label):
+        """Show one sentence, apply the editor's choice. Returns True to stop."""
+        sent = sents[si]
+        print(f"\n--- {label} | score {now:.3f} | "
+              f"{args.minutes - (time.monotonic() - t0) / 60:.1f} min left ---")
+        print(mark_red(sent, key))
+        options = []
+        for start, end, orig, norm, first in red_words(sent, key):
+            if orig[:1].isupper() and not first:
+                continue                             # capitalized mid-sentence: a name
+            syns = [match_case(s, orig) for s in green_synonyms(norm, key, wordnet)]
+            if syns:
+                labels = []
+                for s in syns:
+                    options.append((start, end, orig, s))
+                    labels.append(f"{len(options)}) {s}")
+                print(f"  {orig}: " + "  ".join(labels))
+        choice = ask("Numbers to apply, e = rewrite, ? words = check colors, "
+                     "Enter = keep, q = stop: ")
+        n_before = len(edits)
 
-            if choice.lower() == "q":
-                stop_reason, stop = "stopped by editor", True
-                break
-            if choice.lower() == "e":
-                draft = sent
-                while True:
-                    new = input("New sentence (Enter = cancel): ").strip()
-                    if not new:
-                        break
-                    if not tokenize(new):
-                        print("That has no words; try again.")
-                        continue
-                    sents[si] = new
-                    _, preview = current()
-                    sents[si] = draft
-                    print(f"  {mark_red(new, key)}")
-                    print(f"  Score would be {preview:.3f} (now {now:.3f}).")
-                    ok = input("  a = accept, e = edit again, Enter = cancel: ").strip().lower()
-                    if ok == "a":
-                        edits.append({"type": "rewrite", "before": sent, "after": new})
-                        sents[si] = new
-                        break
-                    if ok != "e":
-                        break
-            elif choice:
-                try:
-                    picks = sorted({int(x) for x in choice.split()})
-                    chosen = [options[p - 1] for p in picks if 1 <= p <= len(options)]
-                except ValueError:
-                    print("Not understood; sentence kept.")
-                    chosen = []
-                used, new = set(), sent
-                for start, end, orig, rep in sorted(chosen, key=lambda o: -o[0]):
-                    if start in used:                # two choices for the same word: keep one
-                        continue
-                    used.add(start)
-                    new = replace_word(new, start, end, rep)
-                    edits.append({"type": "swap", "from": orig, "to": rep})
+        if choice.lower() == "q":
+            return True
+        if choice.lower() == "e":
+            while True:
+                new = ask("New sentence (Enter = cancel): ")
+                if not new:
+                    break
+                if not tokenize(new):
+                    print("That has no words; try again.")
+                    continue
                 sents[si] = new
+                _, preview = current()
+                sents[si] = sent
+                print(f"  {mark_red(new, key)}")
+                print(f"  Score would be {preview:.3f} (now {now:.3f}).")
+                ok = ask("  a = accept, e = edit again, Enter = cancel: ").lower()
+                if ok == "a":
+                    edits.append({"type": "rewrite", "before": sent, "after": new})
+                    sents[si] = new
+                    break
+                if ok != "e":
+                    break
+        elif choice:
+            try:
+                picks = sorted({int(x) for x in choice.split()})
+                chosen = [options[p - 1] for p in picks if 1 <= p <= len(options)]
+            except ValueError:
+                print("Not understood; sentence kept.")
+                chosen = []
+            used, new = set(), sent
+            for start, end, orig, rep in sorted(chosen, key=lambda o: -o[0]):
+                if start in used:                    # two choices for the same word: keep one
+                    continue
+                used.add(start)
+                new = replace_word(new, start, end, rep)
+                edits.append({"type": "swap", "from": orig, "to": rep})
+            sents[si] = new
 
-            text, now = current()
-            for e in edits[n_before:]:
-                e["score_after"] = round(now, 4)    # shows whether each edit helped
-            if now > best_score:
-                best_text, best_score = text, now
-        if stop:
-            break
+        _, after = current()
+        for e in edits[n_before:]:
+            e["score_after"] = round(after, 4)      # shows whether each edit helped
+        return False
+
+    print(f"\n{args.passage} ({set_name}) start score {start_score:.3f}, target {args.target}")
+    print("Tip: at any prompt, type  ? word1 word2  to check which words are green.")
+    total_sents = sum(len(s) for s in paras)
+    stop, pass_no = False, 0
+    # Keep making passes over the passage until the target, the time limit, or the editor stops.
+    while not stop:
+        pass_no += 1
+        if pass_no > 1:
+            again = ask(f"\nPass {pass_no - 1} finished. Start pass {pass_no}? "
+                        "Enter = yes, q = stop: ").lower()
+            if again == "q":
+                stop_reason = "stopped by editor after full pass"
+                break
+        done = 0
+        for sents in paras:
+            for si in range(len(sents)):
+                done += 1
+                text, now = current()
+                if now >= args.target:
+                    stop_reason, stop = "reached target", True
+                    break
+                if (time.monotonic() - t0) / 60 >= args.minutes:
+                    stop_reason, stop = "time limit", True
+                    break
+                if edit_sentence(sents, si, now, f"Pass {pass_no} | sentence {done}/{total_sents}"):
+                    stop_reason, stop = "stopped by editor", True
+                    break
+                text, now = current()
+                if now > best_score:
+                    best_text, best_score = text, now
+            if stop:
+                break
 
     text, now = current()
     if now > best_score:
