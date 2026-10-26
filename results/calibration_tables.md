@@ -6,8 +6,8 @@ Unmarked calibration passages: 150. Watermarked calibration outputs: 5 (latest a
 |---|---|---|---|
 | 0.55 | 63/150 (42.0%) | 3/5 | 2/5 |
 | 0.60 | 19/150 (12.7%) | 3/5 | 2/5 |
-| 0.65 | 5/150 (3.3%) | 0/5 | 5/5 |
-| 0.70 | 2/150 (1.3%) | 0/5 | 5/5 |
+| 0.65 | 5/150 (3.3%) | 1/5 | 4/5 |
+| 0.70 | 2/150 (1.3%) | 1/5 | 4/5 |
 
 Unmarked calibration passages flagged, by length group:
 
@@ -25,7 +25,7 @@ Unmarked calibration passages flagged, by length group:
 | wm001 | Sravya | 0.619 | 0.629 | +0.010 | 1 | 17.0 | time limit | pending |
 | wm002 | Sravya | 0.379 | 0.408 | +0.029 | 3 | 4.9 | finished all sentences | pending |
 | wm003 | Sravya | 0.475 | 0.500 | +0.025 | 3 | 2.7 | finished all sentences | pending |
-| wm004 | Narmada | 0.491 | 0.613 | +0.123 | 35 | 7.1 | finished all sentences | pending |
+| wm004 | Narmada | 0.491 | 0.752 | +0.261 | 67 | 11.3 | reached target | pending |
 | wm005 | Narmada | 0.584 | 0.615 | +0.031 | 8 | 4.7 | finished all sentences | pending |
 
-Score change from editing: min +0.010, median +0.029, max +0.123. Starting scores: min 0.379, max 0.619.
+Score change from editing: min +0.010, median +0.029, max +0.261. Starting scores: min 0.379, max 0.619.
