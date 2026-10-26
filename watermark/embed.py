@@ -1,12 +1,12 @@
 """Interactive watermarking tool: replace red words with green synonyms.
 
 Run from the repository's main folder:
-    python -m watermark.embed wm001 --editor Sravya --target 0.70 --minutes 15
+    python -m watermark.embed wm001 --editor Sravya --target 0.75 --minutes 15
 
 Works one sentence at a time. Red words are shown as [[word]], with numbered green
-synonyms from WordNet. At each sentence you can:
+synonyms (already in the right form, e.g. "hesitated" for "paused"). At each sentence:
     1 3     apply suggestions 1 and 3
-    e       retype the whole sentence yourself
+    e       rewrite the sentence yourself; you see its new score before accepting
     Enter   keep the sentence and move on
     q       stop
 It stops at the target score or the time limit, whichever comes first, and always saves
@@ -21,8 +21,9 @@ import os
 import re
 import time
 
-from detector.scoring import WORD_RE, load_key, normalize_text, score, tokenize
+from detector.scoring import WORD_RE, load_key, normalize_text, score, tokenize, word_color
 from watermark.changes import changed_words
+from watermark.synonyms import green_synonyms
 
 LOG = os.path.join("results", "watermark_log.csv")
 # Split after . ! ? (or a closing quote), but not after titles such as "Mrs." or "Dr.".
@@ -30,10 +31,10 @@ SENTENCE_RE = re.compile(
     r"(?<!\bMr\.)(?<!\bMrs\.)(?<!\bMs\.)(?<!\bDr\.)(?<!\bSt\.)(?<!\bMessrs\.)"
     r"(?<=[.!?\"'”])\s+(?=[A-Z\"'“])"
 )
-MAX_SUGGESTIONS = 4
+ARTICLE_RE = re.compile(r"\b([Aa])(n?)(\s+)$")
 
 
-# ---------- synonyms ----------
+# ---------- helpers ----------
 
 def load_wordnet():
     try:
@@ -43,21 +44,7 @@ def load_wordnet():
     except LookupError:
         raise SystemExit("WordNet missing. Run: python -c \"import nltk; nltk.download('wordnet')\"")
     except ImportError:
-        raise SystemExit("nltk missing. Run: python -m pip install nltk")
-
-
-def green_synonyms(word, key, wordnet):
-    """Single-word WordNet synonyms of `word` that are green under the key."""
-    found = []
-    for syn in wordnet.synsets(word):
-        for lemma in syn.lemma_names():
-            cand = lemma.lower()
-            if "_" in cand or "-" in cand or cand == word or cand in found:
-                continue
-            toks = tokenize(cand)
-            if len(toks) == 1 and score(cand, key, 0.5)["green_count"] == 1:
-                found.append(cand)
-    return found[:MAX_SUGGESTIONS]
+        raise SystemExit("nltk missing. Run: python -m pip install -r requirements.txt")
 
 
 def match_case(new, old):
@@ -68,28 +55,42 @@ def match_case(new, old):
     return new
 
 
-# ---------- text handling ----------
-
 def split_passage(text):
     """List of paragraphs, each a list of sentences."""
     return [SENTENCE_RE.split(p.strip()) for p in text.strip().split("\n\n") if p.strip()]
 
 
 def join_passage(paras):
-    return "\n\n".join(" ".join(s for s in sents) for sents in paras) + "\n"
+    return "\n\n".join(" ".join(sents) for sents in paras) + "\n"
 
 
 def red_words(sentence, key):
-    """(start, end, original, normalized) for each red word in the sentence."""
+    """(start, end, original, normalized, is_first_word) for each red word in the sentence."""
     out = []
-    for m in WORD_RE.finditer(normalize_text(sentence)):
-        word = m.group()
-        if score(word, key, 0.5)["green_count"] == 0:
-            out.append((m.start(), m.end(), sentence[m.start():m.end()], word))
+    for i, m in enumerate(WORD_RE.finditer(normalize_text(sentence))):
+        if word_color(m.group(), key) == 0:
+            out.append((m.start(), m.end(), sentence[m.start():m.end()], m.group(), i == 0))
     return out
 
 
-# ---------- main loop ----------
+def mark_red(sentence, key):
+    shown = sentence
+    for start, end, orig, _, _ in reversed(red_words(sentence, key)):
+        shown = shown[:start] + f"[[{orig}]]" + shown[end:]
+    return shown
+
+
+def replace_word(text, start, end, new):
+    """Replace text[start:end] with `new`, fixing a preceding "a"/"an" if needed."""
+    before = text[:start]
+    m = ARTICLE_RE.search(before)
+    if m:
+        article = "an" if new[:1].lower() in "aeiou" else "a"
+        if m.group(1).isupper():
+            article = article.capitalize()
+        before = before[:m.start()] + article + m.group(3)
+    return before + new + text[end:]
+
 
 def next_attempt(out_dir, pid):
     n = 1
@@ -98,11 +99,13 @@ def next_attempt(out_dir, pid):
     return n
 
 
+# ---------- main loop ----------
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("passage", help="e.g. wm001")
     ap.add_argument("--editor", required=True, help="your name (for the blind quality check)")
-    ap.add_argument("--target", type=float, default=0.70)
+    ap.add_argument("--target", type=float, default=0.75)
     ap.add_argument("--minutes", type=float, default=15)
     args = ap.parse_args()
 
@@ -139,58 +142,73 @@ def main():
 
     print(f"\n{args.passage} ({set_name}) start score {start_score:.3f}, target {args.target}")
     total_sents = sum(len(s) for s in paras)
-    done = 0
-    for pi, sents in enumerate(paras):
+    done, stop = 0, False
+    for sents in paras:
         for si, sent in enumerate(sents):
             done += 1
             text, now = current()
             elapsed = (time.monotonic() - t0) / 60
             if now >= args.target:
-                stop_reason = "reached target"
+                stop_reason, stop = "reached target", True
                 break
             if elapsed >= args.minutes:
-                stop_reason = "time limit"
+                stop_reason, stop = "time limit", True
                 break
 
-            reds = red_words(sent, key)
-            options, shown = [], sent
-            for start, end, orig, norm in reversed(reds):
-                shown = shown[:start] + f"[[{orig}]]" + shown[end:]
             print(f"\n--- Sentence {done}/{total_sents} | score {now:.3f} | "
                   f"{args.minutes - elapsed:.1f} min left ---")
-            print(shown)
-            for start, end, orig, norm in reds:
-                syns = green_synonyms(norm, key, wordnet)
+            print(mark_red(sent, key))
+            options = []
+            for start, end, orig, norm, first in red_words(sent, key):
+                if orig[:1].isupper() and not first:
+                    continue                         # capitalized mid-sentence: a name
+                syns = [match_case(s, orig) for s in green_synonyms(norm, key, wordnet)]
                 if syns:
                     labels = []
                     for s in syns:
-                        options.append((start, end, orig, match_case(s, orig)))
-                        labels.append(f"{len(options)}) {match_case(s, orig)}")
+                        options.append((start, end, orig, s))
+                        labels.append(f"{len(options)}) {s}")
                     print(f"  {orig}: " + "  ".join(labels))
-            choice = input("Numbers to apply, e = retype, Enter = keep, q = stop: ").strip()
+            choice = input("Numbers to apply, e = rewrite, Enter = keep, q = stop: ").strip()
             n_before = len(edits)
 
             if choice.lower() == "q":
-                stop_reason = "stopped by editor"
+                stop_reason, stop = "stopped by editor", True
                 break
             if choice.lower() == "e":
-                new = input("New sentence: ").strip()
-                if new and tokenize(new):
-                    edits.append({"type": "retype", "before": sent, "after": new})
+                draft = sent
+                while True:
+                    new = input("New sentence (Enter = cancel): ").strip()
+                    if not new:
+                        break
+                    if not tokenize(new):
+                        print("That has no words; try again.")
+                        continue
                     sents[si] = new
+                    _, preview = current()
+                    sents[si] = draft
+                    print(f"  {mark_red(new, key)}")
+                    print(f"  Score would be {preview:.3f} (now {now:.3f}).")
+                    ok = input("  a = accept, e = edit again, Enter = cancel: ").strip().lower()
+                    if ok == "a":
+                        edits.append({"type": "rewrite", "before": sent, "after": new})
+                        sents[si] = new
+                        break
+                    if ok != "e":
+                        break
             elif choice:
                 try:
-                    picks = sorted({int(x) for x in choice.split()}, reverse=True)
+                    picks = sorted({int(x) for x in choice.split()})
                     chosen = [options[p - 1] for p in picks if 1 <= p <= len(options)]
                 except ValueError:
                     print("Not understood; sentence kept.")
                     chosen = []
                 used, new = set(), sent
                 for start, end, orig, rep in sorted(chosen, key=lambda o: -o[0]):
-                    if start in used:          # two choices for the same word: keep one
+                    if start in used:                # two choices for the same word: keep one
                         continue
                     used.add(start)
-                    new = new[:start] + rep + new[end:]
+                    new = replace_word(new, start, end, rep)
                     edits.append({"type": "swap", "from": orig, "to": rep})
                 sents[si] = new
 
@@ -199,9 +217,8 @@ def main():
                 e["score_after"] = round(now, 4)    # shows whether each edit helped
             if now > best_score:
                 best_text, best_score = text, now
-        else:
-            continue
-        break
+        if stop:
+            break
 
     text, now = current()
     if now > best_score:
