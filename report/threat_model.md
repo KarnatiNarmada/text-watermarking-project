@@ -33,6 +33,26 @@ Each cell is labeled **Prediction** (reasoning only) or **Measured** (tested in 
 - **Defense:** set the watermarking target well above the detection threshold so more edits are
   needed; keep normalization that neutralizes character tricks. No defense stops a thorough
   paraphrase, because the watermark lives only in word choice.
+- **Attack (round-trip translation):** translate the text into another
+  language and back to English with a free translator. Almost every word is
+  regenerated, so each new word gets a fresh random color and the score falls
+  close to 0.50, like a full paraphrase. Names, numbers, and technical terms
+  often survive unchanged and keep their original colors.
+- **Effort (round-trip translation):** 0 queries and no skill; free tools do
+  it in seconds.
+- **Quality (round-trip translation):** meaning is mostly kept, but wording
+  can become awkward, and technical terms or tone may change.
+- **Attack (padding with normal text):** add new, unwatermarked sentences
+  without editing the original. Extra words score about 0.50, which pulls the
+  whole passage's average down. For the same 150-word passage at 0.05 above
+  the threshold, the attacker needs about 7.5 / (threshold - 0.50) extra
+  words, so the closer the threshold is to 0.50, the more padding is needed.
+- **Quality (padding):** the original text is untouched, but the passage
+  becomes longer and may read as padded or off-topic.
+- **Defense (padding):** score the text in smaller windows (for example,
+  each paragraph or every 50 words) instead of only the whole passage, so a
+  watermarked section is still caught inside padded text.
+
 
 ### Removal, query access (Measured in Milestone 2, Attack 1)
 
@@ -46,6 +66,19 @@ Each cell is labeled **Prediction** (reasoning only) or **Measured** (tested in 
 - **Defense:** rate limits per account, limiting who may query, one account per person,
   monitoring many near-identical submissions, and hiding scores (which slows but does not stop
   the attack, since yes/no responses still leak colors).
+- **Attack (many accounts):** the attacker spreads queries across several
+  accounts to get around a per-account rate limit, so the same 10 to 30
+  queries finish faster.
+- **Defense (many accounts):** add a global limit on near-identical texts
+  across all accounts, and require identity checks for new accounts.
+- **Attack (yes/no mode):** hiding the score makes progress harder to see,
+  because the attacker only learns something when the decision flips.
+  However, the one-word probe ("dog dog dog") still works, because a
+  single-word text is either fully green or fully red, so the yes/no
+  answer reveals its color.
+- **Defense (yes/no mode):** reject texts that are too short or too
+  repetitive (for example, fewer than 20 unique words), so single-word
+  probes cannot be used to learn colors.
 
 ### Removal, key access (Prediction; not tested)
 
@@ -57,6 +90,11 @@ Each cell is labeled **Prediction** (reasoning only) or **Measured** (tested in 
 - **Defense:** protect the key (few holders, secure storage, separate detection from
   watermarking roles) and replace it if it leaks. Once the key is known, removal cannot be
   prevented.
+- **Defense (after a key leak):** switch to a new key immediately and treat
+  any detection result after the leak date as untrusted for the old key,
+  since anyone holding it could have removed or faked the watermark. Past
+  "not flagged" decisions on important cases should be re-checked, and new
+  text should be watermarked and detected only with the new key.
 
 **Observation:** removal becomes cheaper as access increases, and passages scoring just above
 the threshold are the easiest to unflag. In calibration, careful synonym swaps raised wm004 and
@@ -66,51 +104,17 @@ wm005 only to 0.547 and 0.615, so watermarked passages may have a small margin.
 
 ## Forgery row (Nikitha, Sravya)
 
-> DRAFT for Nikitha and Sravya to review, correct, and extend.
+### Forgery, no access
 
-### Forgery, no access (Prediction)
-
-- **Attack:** without the key or the detector, the attacker cannot tell which words are green.
-  Random substitutions leave the expected score at about 0.50, so there is no reliable way to
-  raise it. The only options are luck: writing very repetitive text (a few words repeated many
-  times, so the score swings far from 0.50, up or down) or relying on the passages that are
-  already flagged by chance.
-- **Effort:** 0 queries, but no way to check success. The success chance is roughly the
-  false-positive rate for that kind of text (2 of 150 unmarked calibration passages at 0.70).
-- **Quality:** repetitive text is unreadable; ordinary text is unchanged but almost never flagged.
-- **Defense:** keep the key secret, choose a high threshold, and do not judge very short or very
-  repetitive texts.
+_To be completed._
 
 ### Forgery, query access (Measured in Milestone 2, Attack 3)
 
-- **Attack:** learn word colors through the detector, then replace red words with green
-  synonyms. Submitting one word repeated (for example "garden garden garden") scores 0 or 1, so
-  even a yes/no response reveals that word's color. Hiding the score does not help, and a minimum
-  word count does not help either, because the word can be repeated as many times as required.
-- **Effort:** about 1 query per word whose color is learned, plus a few queries per passage to
-  confirm. A 100-query preparation budget reveals about 100 colors, which can be reused across
-  passages. A rate limit increases time, not the number of queries.
-- **Quality:** the same limits as legitimate watermarking: natural green synonyms are scarce, so
-  reaching the threshold without hurting readability is hard (our calibration edits added only
-  +0.01 to +0.06).
-- **Defense:** limit who may query, rate-limit per account and per person, reject or log
-  submissions with very few distinct words (the repeated-word probe), and monitor accounts that
-  submit many near-identical texts.
+_To be completed._
 
 ### Forgery, key access (Measured in Milestone 2, Attack 2)
 
-- **Attack:** compute colors locally and replace red words with green synonyms, exactly as our
-  legitimate watermarking tool does.
-- **Effort:** 0 queries. Editing effort equals legitimate watermarking (about 5 to 15 minutes per
-  passage in calibration).
-- **Quality:** the same as legitimate watermarking, because it is the same procedure.
-- **Defense:** none once the key is known: a forged output cannot be distinguished from a
-  legitimate one. The operator must protect the key, replace it after a leak, and treat flags
-  made after the leak as unreliable.
-
-**Observation:** with the key, forgery is exactly as easy as legitimate watermarking. Our
-calibration shows legitimate watermarking rarely exceeded 0.70, so forgery is limited by the
-same difficulty, not by any security property of the scheme.
+_To be completed._
 
 ---
 
@@ -118,54 +122,12 @@ same difficulty, not by any security property of the scheme.
 
 ### Key distribution (Narmada)
 
-> DRAFT to review and extend.
-
-- **Who holds the key:** watermarking and local detection both need the key, and anyone who can
-  compute colors can also forge or remove watermarks. So only the operator's detection service
-  should hold the key. Everyone else (teachers, reviewers, students) should submit queries to the
-  service instead of detecting locally.
-- **What the operator sees:** the service must read the full submitted text to score it. The
-  operator can therefore access document content during detection. Our service logs only the
-  account, time, outcome, and rate-limit status, not the text.
-- **Independent review of a disputed result:** a trusted third party (for example a university
-  integrity office) could hold a sealed copy of the key and rerun the detector on the disputed
-  text, then report the score and the per-word colors for that text only. Revealing colors for
-  one passage leaks only those words' colors, not the whole key. Alternatively, keys can be
-  replaced regularly and old keys published after retirement, so past results can be checked by
-  anyone without weakening current detection.
+_To be completed._
 
 ### Context dependence (Jaya Prakash)
 
-> DRAFT for Jaya Prakash to review and extend.
-
-In a context-dependent scheme (as in Kirchenbauer et al.), a word's color depends on the previous
-word as well, for example HMAC(key, previous word + word).
-
-- **Repeated-word probe:** "garden garden garden" would reveal only the color of "garden" after
-  "garden", not after other words. Learning useful colors would require querying word pairs, so
-  the number of queries grows from about the vocabulary size to about its square. Query-access
-  forgery and removal become much more expensive.
-- **Key access:** unchanged. With the key, the attacker computes pair colors locally.
-- **Editing:** changing one word changes the colors of two positions (that word and the next), so
-  both watermarking and removal edits have wider effects. Removal by random paraphrase becomes
-  easier, because each change re-randomizes two colors.
-- **Repetition and false positives:** frequent words such as "the" would get different colors in
-  different contexts, so a few common words would no longer shift every passage in the same
-  direction. Unmarked scores would vary less, which should reduce false positives at the same
-  threshold.
+_To be completed._
 
 ### Digital signatures (Sravya)
 
-> DRAFT for Sravya to review and extend.
-
-- **How signing works:** the source computes a signature over the exact text with a private key;
-  anyone can verify it with the matching public key. Verification proves that whoever holds the
-  private key signed this exact text.
-- **Editing:** a signature breaks after any change, even one character. A watermark is in the
-  words themselves, so it can survive small edits partly, but it also fades with paraphrasing.
-- **Key compromise:** if a signing key leaks, an attacker can sign anything; certificates can be
-  revoked, and verification never needs the private key. Our watermark uses one secret key for
-  both watermarking and detection, so whoever can detect locally can also forge and remove.
-- **What verification establishes:** a valid signature shows the text came unchanged from the
-  key holder; a missing signature proves nothing. A watermark flag only means the text is unusually
-  green: it can be a false positive, and neither method proves who actually wrote the text.
+_To be completed._
