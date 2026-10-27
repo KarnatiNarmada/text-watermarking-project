@@ -1,0 +1,151 @@
+id,title,length_group,green_fraction,green_count,total_words,distinct_words,flagged_0.70
+u031,Moby Dick,short,0.5667,34,60,48,False
+u032,Moby Dick,long,0.445,97,218,129,False
+u033,Moby Dick,medium,0.5448,79,145,94,False
+u034,Moby Dick,short,0.6211,59,95,65,False
+u035,Moby Dick,short,0.4773,21,44,37,False
+u036,Moby Dick,medium,0.542,71,131,102,False
+u037,Moby Dick,long,0.5928,182,307,190,False
+u038,Moby Dick,long,0.4915,174,354,221,False
+u039,Moby Dick,short,0.566,30,53,48,False
+u040,Moby Dick,medium,0.5526,63,114,80,False
+u071,Dracula,medium,0.5815,107,184,112,False
+u072,Dracula,short,0.5972,43,72,55,False
+u073,Dracula,medium,0.5227,92,176,116,False
+u074,Dracula,long,0.5292,190,359,208,False
+u075,Dracula,short,0.4565,21,46,31,False
+u076,Dracula,long,0.4802,121,252,138,False
+u077,Dracula,medium,0.4014,57,142,86,False
+u078,Dracula,long,0.5524,158,286,165,False
+u079,Dracula,short,0.5645,35,62,52,False
+u080,Dracula,medium,0.5308,69,130,85,False
+u101,Great Expectations,short,0.4933,37,75,42,False
+u102,Great Expectations,short,0.4833,29,60,51,False
+u103,Great Expectations,short,0.383,18,47,41,False
+u104,Great Expectations,medium,0.4597,57,124,82,False
+u105,Great Expectations,long,0.5682,150,264,151,False
+u106,Great Expectations,long,0.5223,117,224,140,False
+u107,Great Expectations,long,0.5447,140,257,153,False
+u108,Great Expectations,medium,0.5027,93,185,118,False
+u109,Great Expectations,medium,0.4914,86,175,114,False
+u110,Great Expectations,medium,0.5175,59,114,73,False
+u131,The Prince,long,0.4779,108,226,139,False
+u132,The Prince,medium,0.5676,63,111,73,False
+u133,The Prince,long,0.5737,179,312,165,False
+u134,The Prince,short,0.4595,34,74,59,False
+u135,The Prince,long,0.4613,167,362,185,False
+u136,The Prince,medium,0.5772,86,149,96,False
+u137,The Prince,short,0.5405,40,74,48,False
+u138,The Prince,medium,0.5135,57,111,78,False
+u139,The Prince,medium,0.5174,89,172,111,False
+u140,The Prince,short,0.5354,53,99,73,False
+u141,Crime and Punishment,long,0.5508,141,256,148,False
+u142,Crime and Punishment,short,0.4444,20,45,42,False
+u143,Crime and Punishment,medium,0.463,50,108,79,False
+u144,Crime and Punishment,long,0.4217,97,230,151,False
+u145,Crime and Punishment,short,0.4848,32,66,50,False
+u146,Crime and Punishment,long,0.4538,108,238,139,False
+u147,Crime and Punishment,short,0.5333,24,45,41,False
+u148,Crime and Punishment,medium,0.5298,80,151,100,False
+u149,Crime and Punishment,medium,0.5597,75,134,88,False
+u150,Crime and Punishment,long,0.5502,137,249,136,False
+u151,Treasure Island,long,0.4393,94,214,119,False
+u152,Treasure Island,long,0.4879,101,207,113,False
+u153,Treasure Island,short,0.375,15,40,33,False
+u154,Treasure Island,long,0.4703,103,219,131,False
+u155,Treasure Island,short,0.5111,23,45,36,False
+u156,Treasure Island,medium,0.5046,55,109,77,False
+u157,Treasure Island,short,0.5965,34,57,46,False
+u158,Treasure Island,medium,0.4969,81,163,116,False
+u159,Treasure Island,medium,0.5312,85,160,104,False
+u160,Treasure Island,short,0.6024,50,83,66,False
+u161,The Time Machine,long,0.6737,159,236,132,False
+u162,The Time Machine,long,0.5856,195,333,187,False
+u163,The Time Machine,medium,0.5135,57,111,81,False
+u164,The Time Machine,medium,0.4929,69,140,86,False
+u165,The Time Machine,short,0.4884,42,86,63,False
+u166,The Time Machine,medium,0.54,81,150,104,False
+u167,The Time Machine,long,0.5,150,300,182,False
+u168,The Time Machine,short,0.4861,35,72,56,False
+u169,The Time Machine,medium,0.4959,60,121,80,False
+u170,The Time Machine,short,0.5417,39,72,50,False
+u171,The War of the Worlds,long,0.5072,106,209,132,False
+u172,The War of the Worlds,long,0.4519,94,208,127,False
+u173,The War of the Worlds,short,0.5862,51,87,65,False
+u174,The War of the Worlds,medium,0.4971,85,171,118,False
+u175,The War of the Worlds,medium,0.5435,75,138,98,False
+u176,The War of the Worlds,medium,0.6093,92,151,100,False
+u177,The War of the Worlds,short,0.5254,31,59,47,False
+u178,The War of the Worlds,long,0.485,113,233,148,False
+u179,The War of the Worlds,long,0.542,129,238,142,False
+u180,The War of the Worlds,short,0.6333,19,30,26,False
+u181,Heart of Darkness,medium,0.4954,54,109,84,False
+u182,Heart of Darkness,short,0.5543,51,92,72,False
+u183,Heart of Darkness,short,0.6269,42,67,50,False
+u184,Heart of Darkness,short,0.5,20,40,30,False
+u185,Heart of Darkness,long,0.5271,175,332,197,False
+u186,Heart of Darkness,long,0.5325,131,246,134,False
+u187,Heart of Darkness,medium,0.568,71,125,85,False
+u188,Heart of Darkness,short,0.4868,37,76,60,False
+u189,Heart of Darkness,long,0.5358,142,265,164,False
+u190,Heart of Darkness,medium,0.5417,65,120,82,False
+u191,Metamorphosis,medium,0.5,63,126,84,False
+u192,Metamorphosis,medium,0.5822,85,146,100,False
+u193,Metamorphosis,short,0.6548,55,84,56,False
+u194,Metamorphosis,long,0.5487,197,359,171,False
+u195,Metamorphosis,long,0.5432,151,278,153,False
+u196,Metamorphosis,long,0.5676,210,370,187,False
+u197,Metamorphosis,short,0.5455,48,88,63,False
+u198,Metamorphosis,medium,0.563,76,135,90,False
+u199,Metamorphosis,medium,0.5238,99,189,119,False
+u200,Metamorphosis,short,0.5769,45,78,58,False
+u201,Dubliners,short,0.5294,18,34,22,False
+u202,Dubliners,long,0.4541,94,207,129,False
+u203,Dubliners,short,0.575,23,40,36,False
+u204,Dubliners,long,0.5463,183,335,159,False
+u205,Dubliners,short,0.5254,31,59,51,False
+u206,Dubliners,medium,0.5116,66,129,87,False
+u207,Dubliners,long,0.5896,125,212,125,False
+u208,Dubliners,medium,0.4862,53,109,69,False
+u209,Dubliners,long,0.553,193,349,194,False
+u210,Dubliners,medium,0.6159,101,164,98,False
+u221,Gulliver's Travels,short,0.5426,51,94,74,False
+u222,Gulliver's Travels,medium,0.5152,85,165,102,False
+u223,Gulliver's Travels,medium,0.5316,84,158,115,False
+u224,Gulliver's Travels,long,0.5906,202,342,194,False
+u225,Gulliver's Travels,short,0.6066,37,61,43,False
+u226,Gulliver's Travels,medium,0.6066,111,183,133,False
+u227,Gulliver's Travels,short,0.5278,38,72,53,False
+u228,Gulliver's Travels,medium,0.4971,85,171,108,False
+u229,Gulliver's Travels,long,0.5704,166,291,177,False
+u230,Gulliver's Travels,long,0.5364,199,371,207,False
+u251,The Three Musketeers,long,0.5074,137,270,145,False
+u252,The Three Musketeers,medium,0.5588,57,102,68,False
+u253,The Three Musketeers,short,0.4412,15,34,30,False
+u254,The Three Musketeers,long,0.5602,121,216,122,False
+u255,The Three Musketeers,short,0.5797,40,69,56,False
+u256,The Three Musketeers,medium,0.4274,50,117,78,False
+u257,The Three Musketeers,short,0.593,51,86,59,False
+u258,The Three Musketeers,long,0.5261,111,211,113,False
+u259,The Three Musketeers,medium,0.5255,72,137,97,False
+u260,The Three Musketeers,medium,0.5352,76,142,99,False
+u271,The Wealth of Nations,long,0.6299,160,254,91,False
+u272,The Wealth of Nations,long,0.568,117,206,108,False
+u273,The Wealth of Nations,long,0.5897,171,290,151,False
+u274,The Wealth of Nations,medium,0.5273,58,110,55,False
+u275,The Wealth of Nations,short,0.5435,50,92,68,False
+u276,The Wealth of Nations,short,0.5873,37,63,37,False
+u277,The Wealth of Nations,medium,0.6095,64,105,68,False
+u278,The Wealth of Nations,short,0.4868,37,76,49,False
+u279,The Wealth of Nations,short,0.5833,49,84,50,False
+u280,The Wealth of Nations,medium,0.6867,103,150,82,False
+u291,The Great Gatsby,short,0.5143,18,35,30,False
+u292,The Great Gatsby,long,0.5297,107,202,122,False
+u293,The Great Gatsby,medium,0.5101,76,149,97,False
+u294,The Great Gatsby,short,0.5833,42,72,47,False
+u295,The Great Gatsby,medium,0.5462,65,119,93,False
+u296,The Great Gatsby,long,0.4527,91,201,120,False
+u297,The Great Gatsby,long,0.5714,116,203,138,False
+u298,The Great Gatsby,long,0.4737,99,209,138,False
+u299,The Great Gatsby,short,0.6667,30,45,39,False
+u300,The Great Gatsby,medium,0.4733,62,131,95,False

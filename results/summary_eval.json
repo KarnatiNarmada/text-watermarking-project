@@ -1,0 +1,24 @@
+{
+  "set": "evaluation",
+  "key_fingerprint": "80a0d545e012",
+  "passages": 150,
+  "green_fraction": {
+    "min": 0.375,
+    "median": 0.5320499999999999,
+    "max": 0.6867
+  },
+  "tested_by_length": {
+    "short": 49,
+    "medium": 52,
+    "long": 49
+  },
+  "flagged": {
+    "0.70": {
+      "short": 0,
+      "medium": 0,
+      "long": 0,
+      "all": 0,
+      "rate": 0.0
+    }
+  }
+}
