@@ -1,0 +1,11 @@
+{
+  "threshold": 0.70,
+  "target": 0.75,
+  "minutes": 15,
+  "flag_rule": "flagged when green_fraction > threshold (equal is not flagged)",
+  "key_fingerprint": "80a0d545e012",
+  "word_rules": "detector/scoring.py: NFKC, remove zero-width characters, curly apostrophe to plain, casefold, words = letters/digits joined by internal apostrophes",
+  "watermarking_procedure": "watermark/embed.py: inflected same-part-of-speech WordNet synonyms, color checker, sentence rewrites with score preview, multiple passes, best version kept; stop at target or time limit",
+  "chosen_using": "calibration only: 150 unmarked passages and 5 watermarking passages (wm001-wm005)",
+  "frozen_on": "2026-10-27"
+}

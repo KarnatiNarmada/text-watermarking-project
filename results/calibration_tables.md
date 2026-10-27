@@ -22,10 +22,10 @@ Unmarked calibration passages flagged, by length group:
 
 | Passage | Editor | Start | Final | Change | Words changed | Minutes | Stop reason | Usable (reviewer) |
 |---|---|---|---|---|---|---|---|---|
-| wm001 | Sravya | 0.619 | 0.629 | +0.010 | 1 | 17.0 | time limit | pending |
-| wm002 | Sravya | 0.379 | 0.408 | +0.029 | 3 | 4.9 | finished all sentences | pending |
-| wm003 | Sravya | 0.475 | 0.500 | +0.025 | 3 | 2.7 | finished all sentences | pending |
-| wm004 | Narmada | 0.491 | 0.752 | +0.261 | 67 | 11.3 | reached target | pending |
-| wm005 | Narmada | 0.584 | 0.615 | +0.031 | 8 | 4.7 | finished all sentences | pending |
+| wm001 | Sravya | 0.619 | 0.629 | +0.010 | 1 | 17.0 | time limit | yes (JayaPrakash) |
+| wm002 | Sravya | 0.379 | 0.408 | +0.029 | 3 | 4.9 | finished all sentences | yes (JayaPrakash) |
+| wm003 | Sravya | 0.475 | 0.500 | +0.025 | 3 | 2.7 | finished all sentences | yes (JayaPrakash) |
+| wm004 | Narmada | 0.491 | 0.754 | +0.263 | 68 | 10.7 | reached target | yes (Nikitha) |
+| wm005 | Narmada | 0.584 | 0.615 | +0.031 | 8 | 4.7 | finished all sentences | yes (Sravya) |
 
-Score change from editing: min +0.010, median +0.029, max +0.261. Starting scores: min 0.379, max 0.619.
+Score change from editing: min +0.010, median +0.029, max +0.263. Starting scores: min 0.379, max 0.619.

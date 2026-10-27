@@ -41,10 +41,16 @@
       "changed_words": 1,
       "minutes": 16.97,
       "stop_reason": "time limit",
-      "meaning_preserved": [],
-      "readable": [],
-      "reviewers": [],
-      "usable": null
+      "meaning_preserved": [
+        true
+      ],
+      "readable": [
+        true
+      ],
+      "reviewers": [
+        "JayaPrakash"
+      ],
+      "usable": true
     },
     {
       "passage": "wm002",
@@ -57,10 +63,16 @@
       "changed_words": 3,
       "minutes": 4.89,
       "stop_reason": "finished all sentences",
-      "meaning_preserved": [],
-      "readable": [],
-      "reviewers": [],
-      "usable": null
+      "meaning_preserved": [
+        true
+      ],
+      "readable": [
+        true
+      ],
+      "reviewers": [
+        "JayaPrakash"
+      ],
+      "usable": true
     },
     {
       "passage": "wm003",
@@ -73,26 +85,38 @@
       "changed_words": 3,
       "minutes": 2.67,
       "stop_reason": "finished all sentences",
-      "meaning_preserved": [],
-      "readable": [],
-      "reviewers": [],
-      "usable": null
+      "meaning_preserved": [
+        true
+      ],
+      "readable": [
+        true
+      ],
+      "reviewers": [
+        "JayaPrakash"
+      ],
+      "usable": true
     },
     {
       "passage": "wm004",
-      "attempt": 4,
+      "attempt": 5,
       "editor": "Narmada",
       "start": 0.4907,
-      "final": 0.7518,
+      "final": 0.7536,
       "target": 0.75,
       "reached_target": true,
-      "changed_words": 67,
-      "minutes": 11.28,
+      "changed_words": 68,
+      "minutes": 10.69,
       "stop_reason": "reached target",
-      "meaning_preserved": [],
-      "readable": [],
-      "reviewers": [],
-      "usable": null
+      "meaning_preserved": [
+        true
+      ],
+      "readable": [
+        true
+      ],
+      "reviewers": [
+        "Nikitha"
+      ],
+      "usable": true
     },
     {
       "passage": "wm005",
@@ -105,10 +129,16 @@
       "changed_words": 8,
       "minutes": 4.72,
       "stop_reason": "finished all sentences",
-      "meaning_preserved": [],
-      "readable": [],
-      "reviewers": [],
-      "usable": null
+      "meaning_preserved": [
+        true
+      ],
+      "readable": [
+        true
+      ],
+      "reviewers": [
+        "Sravya"
+      ],
+      "usable": true
     }
   ]
 }
