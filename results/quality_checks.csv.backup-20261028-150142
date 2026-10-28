@@ -1,0 +1,12 @@
+passage,set,attempt,editor,reviewer,meaning_preserved,readable,usable,notes,reviewed_at
+wm001,calibration,1,Sravya,JayaPrakash,True,True,True,,2026-10-26T14:45:34
+wm002,calibration,1,Sravya,JayaPrakash,True,True,True,"""confident"" slightly more positive than ""convinced""",2026-10-26T14:48:25
+wm003,calibration,1,Sravya,JayaPrakash,True,True,True,"""complacence"" is an older spelling",2026-10-26T14:50:18
+wm004,calibration,4,Narmada,Sravya,True,False,False,"""; though the income is handsome"" awkward; ""your expenses"" -> ""the spending"" loses direct address; 31 changes, plainer style",2026-10-26T15:08:14
+wm005,calibration,1,Narmada,Sravya,True,True,True,"""most fond"" slightly stiff; Elinor's ""I suppose"" hedge removed",2026-10-26T15:10:32
+wm004,calibration,5,Narmada,Nikitha,True,True,True,"reads naturally; ""honour"" slightly different from ""conscience""; some modern words (sizeable, outlays, buyers); style plainer than original",2026-10-26T15:29:49
+wm011,evaluation,1,JayaPrakash,Nikitha,True,True,True,y,2026-10-28T14:44:15
+wm012,evaluation,1,JayaPrakash,Nikitha,True,True,True,,2026-10-28T14:48:48
+wm013,evaluation,1,JayaPrakash,Nikitha,False,True,False,"The edited version repeats the clerk’s handwriting comparison and removes Guest’s “rather quaint” response, changing the dialogue.",2026-10-28T14:52:57
+wm014,evaluation,1,JayaPrakash,Nikitha,True,True,True,"There is an extra opening quotation mark after “Changed?”; otherwise, the prose is readable and the main meaning is preserved.",2026-10-28T14:55:41
+wm015,evaluation,1,JayaPrakash,Nikitha,True,True,True,"Quotation marks close too early after “come soon” and “confidential,” leaving the following text outside the quotation.",2026-10-28T14:57:59
