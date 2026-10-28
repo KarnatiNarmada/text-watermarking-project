@@ -1,0 +1,266 @@
+{
+  "threshold": 0.7,
+  "target": 0.75,
+  "minutes": 15,
+  "unmarked": {
+    "tested": 150,
+    "flagged": 0,
+    "rate": 0.0,
+    "ci95": [
+      0.0,
+      0.02497113914571871
+    ],
+    "rule_of_three_upper": 0.02,
+    "by_length": {
+      "short": {
+        "flagged": 0,
+        "tested": 49
+      },
+      "medium": {
+        "flagged": 0,
+        "tested": 52
+      },
+      "long": {
+        "flagged": 0,
+        "tested": 49
+      }
+    }
+  },
+  "watermark": {
+    "attempts": 10,
+    "detected": 1,
+    "reached_target": 0,
+    "usable_and_flagged": 1,
+    "quality_pending": 0
+  },
+  "annual": {
+    "volume": 10000,
+    "expected_false_flags": 0.0,
+    "range": [
+      0.0,
+      249.71139145718712
+    ]
+  },
+  "watermark_outputs": [
+    {
+      "passage": "wm006",
+      "attempt": 1,
+      "editor": "Sravya",
+      "start": 0.5049,
+      "final": 0.5049,
+      "target": 0.75,
+      "reached_target": false,
+      "changed_words": 0,
+      "minutes": 122.63,
+      "stop_reason": "stopped by editor",
+      "meaning_preserved": [
+        true
+      ],
+      "readable": [
+        true
+      ],
+      "reviewers": [
+        "Narmada"
+      ],
+      "usable": true
+    },
+    {
+      "passage": "wm007",
+      "attempt": 1,
+      "editor": "Sravya",
+      "start": 0.5802,
+      "final": 0.656,
+      "target": 0.75,
+      "reached_target": false,
+      "changed_words": 17,
+      "minutes": 15.2,
+      "stop_reason": "time limit",
+      "meaning_preserved": [
+        true
+      ],
+      "readable": [
+        false
+      ],
+      "reviewers": [
+        "Narmada"
+      ],
+      "usable": false
+    },
+    {
+      "passage": "wm008",
+      "attempt": 1,
+      "editor": "Sravya",
+      "start": 0.4891,
+      "final": 0.6441,
+      "target": 0.75,
+      "reached_target": false,
+      "changed_words": 37,
+      "minutes": 9.88,
+      "stop_reason": "stopped by editor after full pass",
+      "meaning_preserved": [
+        true
+      ],
+      "readable": [
+        true
+      ],
+      "reviewers": [
+        "Narmada"
+      ],
+      "usable": true
+    },
+    {
+      "passage": "wm009",
+      "attempt": 1,
+      "editor": "Sravya",
+      "start": 0.5672,
+      "final": 0.6364,
+      "target": 0.75,
+      "reached_target": false,
+      "changed_words": 17,
+      "minutes": 12.75,
+      "stop_reason": "stopped by editor",
+      "meaning_preserved": [
+        true
+      ],
+      "readable": [
+        true
+      ],
+      "reviewers": [
+        "Narmada"
+      ],
+      "usable": true
+    },
+    {
+      "passage": "wm010",
+      "attempt": 1,
+      "editor": "Sravya",
+      "start": 0.5874,
+      "final": 0.7226,
+      "target": 0.75,
+      "reached_target": false,
+      "changed_words": 35,
+      "minutes": 11.97,
+      "stop_reason": "stopped by editor",
+      "meaning_preserved": [
+        true
+      ],
+      "readable": [
+        true
+      ],
+      "reviewers": [
+        "Narmada"
+      ],
+      "usable": true
+    },
+    {
+      "passage": "wm011",
+      "attempt": 1,
+      "editor": "JayaPrakash",
+      "start": 0.4571,
+      "final": 0.6067,
+      "target": 0.75,
+      "reached_target": false,
+      "changed_words": 45,
+      "minutes": 16.92,
+      "stop_reason": "time limit",
+      "meaning_preserved": [
+        true
+      ],
+      "readable": [
+        false
+      ],
+      "reviewers": [
+        "Nikitha"
+      ],
+      "usable": false
+    },
+    {
+      "passage": "wm012",
+      "attempt": 1,
+      "editor": "JayaPrakash",
+      "start": 0.5772,
+      "final": 0.6241,
+      "target": 0.75,
+      "reached_target": false,
+      "changed_words": 40,
+      "minutes": 16.07,
+      "stop_reason": "time limit",
+      "meaning_preserved": [
+        true
+      ],
+      "readable": [
+        true
+      ],
+      "reviewers": [
+        "Nikitha"
+      ],
+      "usable": true
+    },
+    {
+      "passage": "wm013",
+      "attempt": 1,
+      "editor": "JayaPrakash",
+      "start": 0.6078,
+      "final": 0.6364,
+      "target": 0.75,
+      "reached_target": false,
+      "changed_words": 55,
+      "minutes": 15.38,
+      "stop_reason": "time limit",
+      "meaning_preserved": [
+        false
+      ],
+      "readable": [
+        true
+      ],
+      "reviewers": [
+        "Nikitha"
+      ],
+      "usable": false
+    },
+    {
+      "passage": "wm014",
+      "attempt": 1,
+      "editor": "JayaPrakash",
+      "start": 0.5328,
+      "final": 0.5546,
+      "target": 0.75,
+      "reached_target": false,
+      "changed_words": 55,
+      "minutes": 25.29,
+      "stop_reason": "time limit",
+      "meaning_preserved": [
+        true
+      ],
+      "readable": [
+        true
+      ],
+      "reviewers": [
+        "Nikitha"
+      ],
+      "usable": true
+    },
+    {
+      "passage": "wm015",
+      "attempt": 1,
+      "editor": "JayaPrakash",
+      "start": 0.5034,
+      "final": 0.5448,
+      "target": 0.75,
+      "reached_target": false,
+      "changed_words": 84,
+      "minutes": 18.95,
+      "stop_reason": "time limit",
+      "meaning_preserved": [
+        true
+      ],
+      "readable": [
+        true
+      ],
+      "reviewers": [
+        "Nikitha"
+      ],
+      "usable": true
+    }
+  ]
+}
