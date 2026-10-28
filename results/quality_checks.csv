@@ -10,3 +10,8 @@
 "wm014","evaluation","1","JayaPrakash","Nikitha","True","True","True","There is an extra opening quotation mark after “Changed?”; otherwise, the prose is readable and the main meaning is preserved.","2026-10-28T14:55:41"
 "wm015","evaluation","1","JayaPrakash","Nikitha","True","True","True","Quotation marks close too early after “come soon” and “confidential,” leaving the following text outside the quotation.","2026-10-28T14:57:59"
 wm011,evaluation,1,JayaPrakash,Nikitha,True,False,False,“Which closes and another starts” is awkward and unclear. There is also missing punctuation after “Mr. Enfield” and a missing closing quotation mark.,2026-10-28T15:05:00
+wm006,evaluation,1,Sravya,Narmada,True,True,True,no changes,2026-10-28T16:11:10
+wm007,evaluation,1,Sravya,Narmada,True,False,False,"missing full stop after ""however""; ""went there and saw"" incomplete; ""descended short"" breaks the idiom ""fallen short""",2026-10-28T16:12:02
+wm008,evaluation,1,Sravya,Narmada,True,True,True,,2026-10-28T16:13:00
+wm009,evaluation,1,Sravya,Narmada,True,True,True,"""brought them back soon"" slightly flat, otherwise natural",2026-10-28T16:13:31
+wm010,evaluation,1,Sravya,Narmada,True,True,True,"""evening"" instead of ""night"" (minor); quote marks mixed; otherwise natural",2026-10-28T16:14:05
