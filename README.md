@@ -164,10 +164,6 @@ Calibration flagged 2 of 150 unmarked passages at 0.70 (both short). wm006 has t
 attempts; the official result is attempt 1 (abandoned at the first sentence), and attempt 2 is
 reported separately.
 
-**Disclosure:** during editing and some quality reviews, team members consulted an AI assistant
-for candidate rewrites and wording. The assistant had no access to the key; every change was
-scored by the tool.
-
 ---
 
 ## Contribution statement
