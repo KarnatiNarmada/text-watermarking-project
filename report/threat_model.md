@@ -97,24 +97,48 @@ Each cell is labeled **Prediction** (reasoning only) or **Measured** (tested in 
   text should be watermarked and detected only with the new key.
 
 **Observation:** removal becomes cheaper as access increases, and passages scoring just above
-the threshold are the easiest to unflag. In calibration, careful synonym swaps raised wm004 and
-wm005 only to 0.547 and 0.615, so watermarked passages may have a small margin.
+the threshold are the easiest to unflag. In evaluation, the only detected passage (wm010) scored
+0.723, just 0.023 above the threshold, so removing about 4 green words would unflag it.
+**Evidence:** free rewrites that ignored word colors (wm011 to wm015) moved scores only +0.02 to
++0.05 despite 40 to 84 changed words, which supports the no-access prediction.
 
 ---
 
 ## Forgery row (Nikitha, Sravya)
 
-### Forgery, no access
+### Forgery, no access (Prediction)
 
-_To be completed._
+- **Attack:** without the key or the detector, the attacker cannot tell which words are green, so
+  random edits leave the score near the unmarked average. The only options are luck: very
+  repetitive text (few words repeated, so the score swings far from the average) or prose that
+  already scores high.
+- **Effort:** 0 queries, but success cannot be checked. The chance is about the false-positive
+  rate (2 of 300 unmarked passages at 0.70 across calibration and evaluation).
+- **Quality:** ordinary text is unchanged; repetitive text is unreadable.
+- **Defense:** keep the key secret, use a high threshold, and refuse very short or repetitive input.
 
 ### Forgery, query access (Measured in Milestone 2, Attack 3)
 
-_To be completed._
+- **Attack:** learn word colors by submitting one word repeated (for example "garden garden
+  garden"). The score is exactly 0 or 1, so even a yes/no answer reveals the color. Then replace red
+  words with green synonyms. Hiding the score and requiring a minimum total word count do not stop
+  this, because the word can be repeated as often as needed.
+- **Effort:** about 1 query per word learned; learned colors can be reused across passages. Rate
+  limits add time, not queries.
+- **Quality:** the same limits as our own watermarking: natural green synonyms are scarce.
+- **Defense:** reject input with very few distinct words, rate-limit per person, limit who may query,
+  and monitor accounts that submit many near-identical texts.
 
 ### Forgery, key access (Measured in Milestone 2, Attack 2)
 
-_To be completed._
+- **Attack:** compute colors locally and replace red words with green synonyms, exactly as our
+  watermarking tool does.
+- **Effort:** 0 queries; about 10 to 15 minutes per passage, as in our evaluation.
+- **Quality:** the same as legitimate watermarking.
+- **Defense:** none once the key is known: forged and real watermarks look identical. The operator
+  must protect and replace the key.
+- **Evidence:** our own key-based watermarking flagged only 1 of 10 evaluation passages, so forgery
+  with the key is limited by the same difficulty, not by any security property of the scheme.
 
 ---
 
@@ -122,12 +146,27 @@ _To be completed._
 
 ### Key distribution (Narmada)
 
-_To be completed._
+Anyone holding the key can compute colors and therefore forge or remove watermarks, so only the
+operator's detection service should hold it; teachers and reviewers should submit queries instead
+of detecting locally. The service must read the full submitted text, so the operator sees document
+content during detection; logs should keep only the account, time and result. A disputed result can
+be checked by a trusted third party holding a sealed copy of the key, who recomputes the score and
+word colors for that text only. After a key leak, the operator must switch to a new key and treat
+results made with the old key as unreliable.
 
 ### Context dependence (Jaya Prakash)
 
-_To be completed._
+If a word's color also depended on the previous word (as in Kirchenbauer et al.), the repeated-word
+probe would reveal only the color of one word pair at a time, so query-access attacks would need far
+more queries. Key-access attacks would not change. Each edit would recolor two words, which makes
+blind paraphrase remove watermarks faster but also makes synonym watermarking harder. Frequent words
+such as "the" would get different colors in different places, so they would no longer shift every
+passage's score in the same direction.
 
 ### Digital signatures (Sravya)
 
-_To be completed._
+A signature proves that the holder of a private key signed exactly this text, and anyone can verify
+it with the public key. Any edit, even one character, breaks it, while a watermark lives in word
+choice and partly survives small edits. A leaked signing key can be revoked, and verifying never
+needs the private key; our scheme uses one secret key for both watermarking and detection, so whoever
+can detect can also forge. Neither method proves who actually wrote the text.
