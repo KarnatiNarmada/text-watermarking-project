@@ -230,3 +230,6 @@ __pycache__/
 venv/
 .DS_Store
 /data/raw/
+
+# Service state (accounts, tokens, logs, counters) - never commit
+service/state/
