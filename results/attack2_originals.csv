@@ -1,0 +1,11 @@
+passage,query_forgery_set,score,flagged,eligible,total_words
+wm006,False,0.5049,False,True,103
+wm007,True,0.5802,False,True,131
+wm008,False,0.4891,False,True,184
+wm009,False,0.5672,False,True,134
+wm010,True,0.5874,False,True,143
+wm011,True,0.4571,False,True,105
+wm012,False,0.5772,False,True,123
+wm013,True,0.6078,False,True,102
+wm014,False,0.5328,False,True,122
+wm015,True,0.5034,False,True,149
