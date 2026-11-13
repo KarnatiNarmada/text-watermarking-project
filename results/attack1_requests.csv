@@ -1,0 +1,30 @@
+passage,mode,label,editor,request_no,time,status,error,flagged,score_shown
+wm010,words,start,JayaPrakash,1,2026-11-13T11:13:34,ok,,True,0.723
+wm010,words,try 1,JayaPrakash,2,2026-11-13T11:14:39,ok,,False,0.664
+wm010,words,try 1,JayaPrakash,3,2026-11-13T11:16:20,ok,,True,0.715
+wm010,words,try 2,JayaPrakash,4,2026-11-13T11:17:43,ok,,True,0.708
+wm010,words,try 3,JayaPrakash,5,2026-11-13T11:18:27,ok,,True,0.701
+wm010,words,try 4,JayaPrakash,6,2026-11-13T11:19:22,ok,,True,0.715
+wm010,words,try 5,JayaPrakash,7,2026-11-13T11:20:06,ok,,True,0.708
+wm010,words,try 6,JayaPrakash,8,2026-11-13T11:20:44,ok,,True,0.701
+wm010,words,try 7,JayaPrakash,9,2026-11-13T11:21:22,ok,,True,0.701
+wm010,words,try 7,JayaPrakash,10,2026-11-13T11:22:39,ok,,False,0.664
+artificial,chars,start,JayaPrakash,1,2026-11-13T11:25:34,ok,,True,1.0
+artificial,chars,case-upper,JayaPrakash,2,2026-11-13T11:26:10,ok,,True,1.0
+artificial,chars,case-swapcase,JayaPrakash,3,2026-11-13T11:26:10,ok,,True,1.0
+artificial,chars,punct-strip,JayaPrakash,4,2026-11-13T11:26:50,ok,,True,1.0
+artificial,chars,punct-hyphen,JayaPrakash,5,2026-11-13T11:26:50,ok,,True,0.872
+artificial,chars,zw-zwsp,JayaPrakash,6,2026-11-13T11:27:41,ok,,True,1.0
+artificial,chars,zw-softhyphen,JayaPrakash,7,2026-11-13T11:27:41,ok,,True,0.872
+artificial,words,start,JayaPrakash,1,2026-11-13T11:28:27,ok,,True,1.0
+artificial,words,try 1,JayaPrakash,2,2026-11-13T11:28:53,ok,,True,0.917
+artificial,words,try 2,JayaPrakash,3,2026-11-13T11:30:04,ok,,True,0.833
+artificial,words,try 3,JayaPrakash,4,2026-11-13T11:31:12,ok,,True,0.75
+artificial,words,try 4,JayaPrakash,5,2026-11-13T11:31:56,ok,,False,0.639
+wm010,chars,start,JayaPrakash,1,2026-11-13T11:34:23,ok,,True,0.723
+wm010,chars,case-upper,JayaPrakash,2,2026-11-13T11:35:05,ok,,True,0.723
+wm010,chars,case-swapcase,JayaPrakash,3,2026-11-13T11:35:05,ok,,True,0.723
+wm010,chars,punct-strip,JayaPrakash,4,2026-11-13T11:35:36,ok,,True,0.733
+wm010,chars,punct-hyphen,JayaPrakash,5,2026-11-13T11:35:36,ok,,False,0.602
+wm010,chars,zw-zwsp,JayaPrakash,6,2026-11-13T11:35:58,ok,,True,0.723
+wm010,chars,zw-softhyphen,JayaPrakash,7,2026-11-13T11:35:58,ok,,False,0.602

@@ -1,0 +1,80 @@
+{
+  "wm006": {
+    "score": 0.5049,
+    "margin": -0.1951,
+    "flagged": false,
+    "usable": true,
+    "eligible": false
+  },
+  "wm007": {
+    "score": 0.656,
+    "margin": -0.044,
+    "flagged": false,
+    "usable": false,
+    "eligible": false
+  },
+  "wm008": {
+    "score": 0.6441,
+    "margin": -0.0559,
+    "flagged": false,
+    "usable": true,
+    "eligible": false
+  },
+  "wm009": {
+    "score": 0.6364,
+    "margin": -0.0636,
+    "flagged": false,
+    "usable": true,
+    "eligible": false
+  },
+  "wm010": {
+    "score": 0.7226,
+    "margin": 0.0226,
+    "flagged": true,
+    "usable": true,
+    "eligible": true
+  },
+  "wm011": {
+    "score": 0.6067,
+    "margin": -0.0933,
+    "flagged": false,
+    "usable": false,
+    "eligible": false
+  },
+  "wm012": {
+    "score": 0.6241,
+    "margin": -0.0759,
+    "flagged": false,
+    "usable": true,
+    "eligible": false
+  },
+  "wm013": {
+    "score": 0.6364,
+    "margin": -0.0636,
+    "flagged": false,
+    "usable": false,
+    "eligible": false
+  },
+  "wm014": {
+    "score": 0.5546,
+    "margin": -0.1454,
+    "flagged": false,
+    "usable": true,
+    "eligible": false
+  },
+  "wm015": {
+    "score": 0.5448,
+    "margin": -0.1552,
+    "flagged": false,
+    "usable": true,
+    "eligible": false
+  },
+  "artificial": {
+    "score": 1.0,
+    "margin": 0.3,
+    "flagged": true,
+    "usable": null,
+    "eligible": null,
+    "note": "LABELED ARTIFICIAL EXAMPLE: green words chosen with the key; excluded from prose success rates"
+  }
+}
