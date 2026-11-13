@@ -3,8 +3,8 @@
     "eligible": 10,
     "attempted": 10,
     "flagged": 3,
-    "successes": 0,
-    "awaiting_review": 10,
+    "successes": 3,
+    "awaiting_review": 0,
     "false_positives": 0,
     "total_minutes": 93.4
   },
@@ -12,8 +12,8 @@
     "eligible": 5,
     "attempted": 5,
     "flagged": 3,
-    "successes": 0,
-    "awaiting_review": 5,
+    "successes": 3,
+    "awaiting_review": 0,
     "false_positives": 0,
     "total_minutes": 46.0
   },
@@ -25,7 +25,7 @@
       "start_score": 0.5049,
       "final_score": 0.5833,
       "flagged": false,
-      "usable": null,
+      "usable": false,
       "success": false,
       "minutes": 13.11,
       "changed_words": 13
@@ -37,8 +37,8 @@
       "start_score": 0.5802,
       "final_score": 0.7025,
       "flagged": true,
-      "usable": null,
-      "success": false,
+      "usable": true,
+      "success": true,
       "minutes": 12.56,
       "changed_words": 22
     },
@@ -49,7 +49,7 @@
       "start_score": 0.4891,
       "final_score": 0.5674,
       "flagged": false,
-      "usable": null,
+      "usable": true,
       "success": false,
       "minutes": 7.48,
       "changed_words": 17
@@ -61,7 +61,7 @@
       "start_score": 0.5672,
       "final_score": 0.6981,
       "flagged": false,
-      "usable": null,
+      "usable": true,
       "success": false,
       "minutes": 15.12,
       "changed_words": 44
@@ -73,8 +73,8 @@
       "start_score": 0.5874,
       "final_score": 0.7016,
       "flagged": true,
-      "usable": null,
-      "success": false,
+      "usable": true,
+      "success": true,
       "minutes": 13.39,
       "changed_words": 31
     },
@@ -85,7 +85,7 @@
       "start_score": 0.4571,
       "final_score": 0.587,
       "flagged": false,
-      "usable": null,
+      "usable": true,
       "success": false,
       "minutes": 6.08,
       "changed_words": 29
@@ -97,7 +97,7 @@
       "start_score": 0.5772,
       "final_score": 0.6581,
       "flagged": false,
-      "usable": null,
+      "usable": true,
       "success": false,
       "minutes": 6.82,
       "changed_words": 17
@@ -109,8 +109,8 @@
       "start_score": 0.6078,
       "final_score": 0.7083,
       "flagged": true,
-      "usable": null,
-      "success": false,
+      "usable": true,
+      "success": true,
       "minutes": 11.58,
       "changed_words": 14
     },
@@ -121,7 +121,7 @@
       "start_score": 0.5328,
       "final_score": 0.5984,
       "flagged": false,
-      "usable": null,
+      "usable": false,
       "success": false,
       "minutes": 4.87,
       "changed_words": 13
@@ -133,7 +133,7 @@
       "start_score": 0.5034,
       "final_score": 0.5315,
       "flagged": false,
-      "usable": null,
+      "usable": true,
       "success": false,
       "minutes": 2.39,
       "changed_words": 9

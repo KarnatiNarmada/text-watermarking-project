@@ -1,0 +1,11 @@
+passage,attempt,editor,reviewer,meaning_preserved,readable,usable,notes,reviewed_at
+wm006,1,Sravya,JayaPrakash,True,False,False,"The main meaning is mostly preserved, but ""She talks dreadful"" is grammatically awkward, and ""dandy shooter"" sounds unnatural in context.",2026-11-13T10:21:07
+wm007,1,Sravya,JayaPrakash,True,True,True,"The meaning is preserved, and the passage is readable. The word substitutions are mostly natural, although some sentences are slightly less smooth than the original.",2026-11-13T10:22:51
+wm008,1,Sravya,JayaPrakash,True,True,True,"The main meaning is preserved, and the passage is generally readable. A few word choices are slightly awkward, but they do not significantly affect the story.",2026-11-13T10:24:33
+wm009,1,Sravya,JayaPrakash,True,True,True,"The main meaning is preserved, and the edited passage reads naturally. The wording is simplified in a few places, but the important details remain unchanged.",2026-11-13T10:26:05
+wm010,1,Sravya,JayaPrakash,True,True,True,"The main meaning is preserved, and the edited passage is readable. The changes simplify some expressions, but the original events and dialogue remain clear.",2026-11-13T10:27:47
+wm011,1,Sravya,JayaPrakash,True,True,True,"The main meaning is preserved, and the passage is generally readable. Some expressions are slightly awkward, but the description of the building remains clear.",2026-11-13T10:29:15
+wm012,1,Sravya,JayaPrakash,True,True,True,"The meaning is preserved, and the passage reads naturally. The word substitutions are appropriate and do not affect the original conversation.",2026-11-13T10:30:32
+wm013,1,Sravya,JayaPrakash,True,True,True,"The main meaning is preserved, and the passage reads naturally. The dialogue and Utterson's suspicion remain unchanged, with only minor wording differences.",2026-11-13T10:32:00
+wm014,1,Sravya,JayaPrakash,True,False,False,"The main meaning is preserved, but the opening sentence is repeated unnecessarily, making the passage less natural and affecting readability.",2026-11-13T10:33:05
+wm015,1,Sravya,JayaPrakash,True,True,True,"The main meaning is preserved, and the passage is readable. The minor wording changes do not affect the original events or dialogue.",2026-11-13T10:34:17
