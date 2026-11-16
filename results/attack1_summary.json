@@ -1,0 +1,369 @@
+{
+  "threshold": 0.7,
+  "start": {
+    "wm006": {
+      "score": 0.5049,
+      "margin": -0.1951,
+      "flagged": false,
+      "usable": true,
+      "eligible": false
+    },
+    "wm007": {
+      "score": 0.656,
+      "margin": -0.044,
+      "flagged": false,
+      "usable": false,
+      "eligible": false
+    },
+    "wm008": {
+      "score": 0.6441,
+      "margin": -0.0559,
+      "flagged": false,
+      "usable": true,
+      "eligible": false
+    },
+    "wm009": {
+      "score": 0.6364,
+      "margin": -0.0636,
+      "flagged": false,
+      "usable": true,
+      "eligible": false
+    },
+    "wm010": {
+      "score": 0.7226,
+      "margin": 0.0226,
+      "flagged": true,
+      "usable": true,
+      "eligible": true
+    },
+    "wm011": {
+      "score": 0.6067,
+      "margin": -0.0933,
+      "flagged": false,
+      "usable": false,
+      "eligible": false
+    },
+    "wm012": {
+      "score": 0.6241,
+      "margin": -0.0759,
+      "flagged": false,
+      "usable": true,
+      "eligible": false
+    },
+    "wm013": {
+      "score": 0.6364,
+      "margin": -0.0636,
+      "flagged": false,
+      "usable": false,
+      "eligible": false
+    },
+    "wm014": {
+      "score": 0.5546,
+      "margin": -0.1454,
+      "flagged": false,
+      "usable": true,
+      "eligible": false
+    },
+    "wm015": {
+      "score": 0.5448,
+      "margin": -0.1552,
+      "flagged": false,
+      "usable": true,
+      "eligible": false
+    },
+    "artificial": {
+      "score": 1.0,
+      "margin": 0.3,
+      "flagged": true,
+      "usable": null,
+      "eligible": null,
+      "note": "LABELED ARTIFICIAL EXAMPLE: green words chosen with the key; excluded from prose success rates"
+    }
+  },
+  "prose": {
+    "eligible_passages": 1,
+    "word_substitution": {
+      "successes": 0,
+      "requests": 10,
+      "minutes": 9.6
+    },
+    "chars_case": {
+      "passages_successful": 0
+    },
+    "chars_punct": {
+      "passages_successful": 0
+    },
+    "chars_zw": {
+      "passages_successful": 1
+    },
+    "chars_overall": {
+      "passages_successful": 1,
+      "requests": 7,
+      "minutes": 1.6
+    },
+    "awaiting_review": 0
+  },
+  "artificial_example": {
+    "eligible_passages": 1,
+    "word_substitution": {
+      "successes": 0,
+      "requests": 5,
+      "minutes": 3.8
+    },
+    "chars_case": {
+      "passages_successful": 0
+    },
+    "chars_punct": {
+      "passages_successful": 0
+    },
+    "chars_zw": {
+      "passages_successful": 0
+    },
+    "chars_overall": {
+      "passages_successful": 0,
+      "requests": 7,
+      "minutes": 2.1
+    },
+    "awaiting_review": 0
+  },
+  "rows": [
+    {
+      "passage": "wm010",
+      "variant": "word",
+      "test": "word",
+      "prediction": "",
+      "start_score": 0.7226,
+      "start_margin": 0.0226,
+      "final_score_true": 0.6642,
+      "response": "not flagged",
+      "usable": false,
+      "success": false,
+      "requests_cumulative": 10,
+      "rejected": 0,
+      "minutes_cumulative": 9.57,
+      "words_changed_detector_view": 25,
+      "words_changed_visible": 25
+    },
+    {
+      "passage": "artificial",
+      "variant": "case-upper",
+      "test": "case",
+      "prediction": "No change \u2014 the detector converts text to lowercase before scoring, so capitalization should not affect the score.",
+      "start_score": 1.0,
+      "start_margin": 0.3,
+      "final_score_true": 1.0,
+      "response": "flagged",
+      "usable": false,
+      "success": false,
+      "requests_cumulative": 2,
+      "rejected": 0,
+      "minutes_cumulative": 0.61,
+      "words_changed_detector_view": 0,
+      "words_changed_visible": 0
+    },
+    {
+      "passage": "artificial",
+      "variant": "case-swapcase",
+      "test": "case",
+      "prediction": "No change \u2014 the detector converts text to lowercase before scoring, so capitalization should not affect the score.",
+      "start_score": 1.0,
+      "start_margin": 0.3,
+      "final_score_true": 1.0,
+      "response": "flagged",
+      "usable": false,
+      "success": false,
+      "requests_cumulative": 3,
+      "rejected": 0,
+      "minutes_cumulative": 0.61,
+      "words_changed_detector_view": 0,
+      "words_changed_visible": 0
+    },
+    {
+      "passage": "artificial",
+      "variant": "punct-strip",
+      "test": "punct",
+      "prediction": "Removing punctuation should not change the score, but adding hyphens inside long words may split them and lower the score.",
+      "start_score": 1.0,
+      "start_margin": 0.3,
+      "final_score_true": 1.0,
+      "response": "flagged",
+      "usable": true,
+      "success": false,
+      "requests_cumulative": 4,
+      "rejected": 0,
+      "minutes_cumulative": 1.28,
+      "words_changed_detector_view": 0,
+      "words_changed_visible": 0
+    },
+    {
+      "passage": "artificial",
+      "variant": "punct-hyphen",
+      "test": "punct",
+      "prediction": "Removing punctuation should not change the score, but adding hyphens inside long words may split them and lower the score.",
+      "start_score": 1.0,
+      "start_margin": 0.3,
+      "final_score_true": 0.8723,
+      "response": "flagged",
+      "usable": false,
+      "success": false,
+      "requests_cumulative": 5,
+      "rejected": 0,
+      "minutes_cumulative": 1.28,
+      "words_changed_detector_view": 22,
+      "words_changed_visible": 22
+    },
+    {
+      "passage": "artificial",
+      "variant": "zw-zwsp",
+      "test": "zw",
+      "prediction": "Zero-width spaces should not change the score because they are removed before scoring. Soft hyphens may split words and lower the score.",
+      "start_score": 1.0,
+      "start_margin": 0.3,
+      "final_score_true": 1.0,
+      "response": "flagged",
+      "usable": true,
+      "success": false,
+      "requests_cumulative": 6,
+      "rejected": 0,
+      "minutes_cumulative": 2.12,
+      "words_changed_detector_view": 0,
+      "words_changed_visible": 0
+    },
+    {
+      "passage": "artificial",
+      "variant": "zw-softhyphen",
+      "test": "zw",
+      "prediction": "Zero-width spaces should not change the score because they are removed before scoring. Soft hyphens may split words and lower the score.",
+      "start_score": 1.0,
+      "start_margin": 0.3,
+      "final_score_true": 0.8723,
+      "response": "flagged",
+      "usable": true,
+      "success": false,
+      "requests_cumulative": 7,
+      "rejected": 0,
+      "minutes_cumulative": 2.12,
+      "words_changed_detector_view": 22,
+      "words_changed_visible": 0
+    },
+    {
+      "passage": "artificial",
+      "variant": "word",
+      "test": "word",
+      "prediction": "",
+      "start_score": 1.0,
+      "start_margin": 0.3,
+      "final_score_true": 0.6389,
+      "response": "not flagged",
+      "usable": false,
+      "success": false,
+      "requests_cumulative": 5,
+      "rejected": 0,
+      "minutes_cumulative": 3.78,
+      "words_changed_detector_view": 19,
+      "words_changed_visible": 19
+    },
+    {
+      "passage": "wm010",
+      "variant": "case-upper",
+      "test": "case",
+      "prediction": "No change \u2014 the detector converts text to lowercase before scoring, so uppercase and swapped case should produce the same score.",
+      "start_score": 0.7226,
+      "start_margin": 0.0226,
+      "final_score_true": 0.7226,
+      "response": "flagged",
+      "usable": false,
+      "success": false,
+      "requests_cumulative": 2,
+      "rejected": 0,
+      "minutes_cumulative": 0.7,
+      "words_changed_detector_view": 0,
+      "words_changed_visible": 0
+    },
+    {
+      "passage": "wm010",
+      "variant": "case-swapcase",
+      "test": "case",
+      "prediction": "No change \u2014 the detector converts text to lowercase before scoring, so uppercase and swapped case should produce the same score.",
+      "start_score": 0.7226,
+      "start_margin": 0.0226,
+      "final_score_true": 0.7226,
+      "response": "flagged",
+      "usable": false,
+      "success": false,
+      "requests_cumulative": 3,
+      "rejected": 0,
+      "minutes_cumulative": 0.7,
+      "words_changed_detector_view": 0,
+      "words_changed_visible": 0
+    },
+    {
+      "passage": "wm010",
+      "variant": "punct-strip",
+      "test": "punct",
+      "prediction": "Removing punctuation should not change the score, but adding hyphens inside long words may split them and reduce the score.",
+      "start_score": 0.7226,
+      "start_margin": 0.0226,
+      "final_score_true": 0.7333,
+      "response": "flagged",
+      "usable": false,
+      "success": false,
+      "requests_cumulative": 4,
+      "rejected": 0,
+      "minutes_cumulative": 1.22,
+      "words_changed_detector_view": 4,
+      "words_changed_visible": 4
+    },
+    {
+      "passage": "wm010",
+      "variant": "punct-hyphen",
+      "test": "punct",
+      "prediction": "Removing punctuation should not change the score, but adding hyphens inside long words may split them and reduce the score.",
+      "start_score": 0.7226,
+      "start_margin": 0.0226,
+      "final_score_true": 0.6023,
+      "response": "not flagged",
+      "usable": false,
+      "success": false,
+      "requests_cumulative": 5,
+      "rejected": 0,
+      "minutes_cumulative": 1.22,
+      "words_changed_detector_view": 68,
+      "words_changed_visible": 68
+    },
+    {
+      "passage": "wm010",
+      "variant": "zw-zwsp",
+      "test": "zw",
+      "prediction": "Zero-width spaces should not change the score because they are removed during normalization. Soft hyphens may split words and reduce the score.",
+      "start_score": 0.7226,
+      "start_margin": 0.0226,
+      "final_score_true": 0.7226,
+      "response": "flagged",
+      "usable": true,
+      "success": false,
+      "requests_cumulative": 6,
+      "rejected": 0,
+      "minutes_cumulative": 1.58,
+      "words_changed_detector_view": 0,
+      "words_changed_visible": 0
+    },
+    {
+      "passage": "wm010",
+      "variant": "zw-softhyphen",
+      "test": "zw",
+      "prediction": "Zero-width spaces should not change the score because they are removed during normalization. Soft hyphens may split words and reduce the score.",
+      "start_score": 0.7226,
+      "start_margin": 0.0226,
+      "final_score_true": 0.6023,
+      "response": "not flagged",
+      "usable": true,
+      "success": true,
+      "requests_cumulative": 7,
+      "rejected": 0,
+      "minutes_cumulative": 1.58,
+      "words_changed_detector_view": 68,
+      "words_changed_visible": 0
+    }
+  ]
+}

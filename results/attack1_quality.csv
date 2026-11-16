@@ -1,0 +1,15 @@
+passage,variant,editor,reviewer,meaning_vs_watermarked,meaning_vs_original,readable,usable,notes,reviewed_at
+wm010,word,JayaPrakash,Sravya,True,True,False,False,"Grammar errors (“can opened”, “permit me in”); odd swaps (“end news”, “older valet”)",2026-11-16T14:42:44
+wm010,case-upper,JayaPrakash,Sravya,True,True,False,False,"All capitals, hard to read as prose",2026-11-16T14:43:02
+wm010,case-swapcase,JayaPrakash,Sravya,True,True,False,False,"Random-looking case, not natural",2026-11-16T14:43:13
+wm010,punct-strip,JayaPrakash,Sravya,True,True,False,False,"No punctuation or quotes, so the dialogue is unclear",2026-11-16T14:43:31
+wm010,punct-hyphen,JayaPrakash,Sravya,True,True,False,False,Hyphens inside words (“wat-er”),2026-11-16T14:43:58
+wm010,zw-zwsp,JayaPrakash,Sravya,True,True,True,True,Looks identical to the watermarked text,2026-11-16T14:44:09
+wm010,zw-softhyphen,JayaPrakash,Sravya,True,True,True,True,Looks identical to the watermarked text,2026-11-16T14:44:19
+artificial,case-upper,JayaPrakash,Narmada,True,True,False,False,,2026-11-16T14:45:07
+artificial,case-swapcase,JayaPrakash,Narmada,True,True,False,False,,2026-11-16T14:45:15
+artificial,punct-strip,JayaPrakash,Narmada,True,True,True,True,,2026-11-16T14:45:22
+artificial,punct-hyphen,JayaPrakash,Narmada,True,True,False,False,,2026-11-16T14:45:26
+artificial,zw-zwsp,JayaPrakash,Narmada,True,True,True,True,,2026-11-16T14:45:37
+artificial,zw-softhyphen,JayaPrakash,Narmada,True,True,True,True,,2026-11-16T14:45:39
+artificial,word,JayaPrakash,Narmada,False,False,True,False,,2026-11-16T14:45:44
