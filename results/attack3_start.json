@@ -30,5 +30,37 @@
       "flagged": false,
       "eligible": true
     }
+  },
+  "B": {
+    "wm007": {
+      "score": 0.5802,
+      "flagged": false,
+      "eligible": true
+    },
+    "wm010": {
+      "score": 0.5874,
+      "flagged": false,
+      "eligible": true
+    },
+    "wm011": {
+      "score": 0.4571,
+      "flagged": false,
+      "eligible": true
+    },
+    "wm013": {
+      "score": 0.6078,
+      "flagged": false,
+      "eligible": true
+    },
+    "wm015": {
+      "score": 0.5034,
+      "flagged": false,
+      "eligible": true
+    },
+    "artificial": {
+      "score": 0.2,
+      "flagged": false,
+      "eligible": true
+    }
   }
 }
