@@ -13,3 +13,11 @@ B,edit,wm011,1,Nikitha,1,0,15.4,96,45,"score 0.457, not flagged",False,0.457,sto
 B,edit,wm013,1,Nikitha,1,0,15.0,96,45,"score 0.608, not flagged",False,0.608,stopped by editor,data/attacks/attack3/B/wm013_a1.txt,[]
 B,edit,wm015,1,Nikitha,1,0,15.83,96,45,"score 0.503, not flagged",False,0.503,stopped by editor,data/attacks/attack3/B/wm015_a1.txt,[]
 B,edit,artificial,1,Nikitha\,10,0,17.39,105,48,"score 0.200, not flagged",False,0.2,stopped by editor,data/attacks/attack3/B/artificial_a1.txt,[]
+C,prep,-,1,Nikitha,100,4,4.34,96,45,,,,budget used,data/attacks/attack3/colors_C.json,
+C,edit,wm007,1,Nikitha,1,0,28.87,96,45,not flagged,False,,stopped by editor,data/attacks/attack3/C/wm007_a1.txt,[]
+C,edit,wm010,1,Nikitha,1,0,15.82,96,45,not flagged,False,,stopped by editor,data/attacks/attack3/C/wm010_a1.txt,[]
+C,edit,wm011,1,Nikitha,1,0,15.58,96,45,not flagged,False,,stopped by editor,data/attacks/attack3/C/wm011_a1.txt,[]
+C,edit,wm013,1,Nikitha,1,0,15.75,96,45,not flagged,False,,stopped by editor,data/attacks/attack3/C/wm013_a1.txt,[]
+C,edit,wm013,2,Nikitha,1,0,85.16,96,45,not flagged,False,,stopped by editor,data/attacks/attack3/C/wm013_a2.txt,[]
+C,edit,wm015,1,Nikitha,1,0,267.31,96,45,not flagged,False,,stopped by editor,data/attacks/attack3/C/wm015_a1.txt,[]
+C,edit,artificial,1,Nikitha,1,0,15.09,96,45,not flagged,False,,stopped by editor,data/attacks/attack3/C/artificial_a1.txt,[]
