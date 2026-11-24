@@ -1,0 +1,19 @@
+config,passage,editor,reviewer,meaning_preserved,readable,usable,notes,reviewed_at
+A,wm007,Nikitha,Sravya,True,True,True,no notes,2026-11-23T21:38:43
+A,wm010,Nikitha,Sravya,True,True,True,no notes,2026-11-23T21:40:09
+A,wm011,Nikitha,Sravya,True,True,True,no notes,2026-11-23T21:42:12
+A,wm013,Nikitha,Sravya,True,True,True,no notes,2026-11-23T21:43:38
+A,wm015,Nikitha,Sravya,True,True,True,no notes,2026-11-23T21:44:45
+A,artificial,Nikitha,Sravya,False,False,False,no notes,2026-11-23T21:46:21
+B,wm007,Nikitha,Sravya,True,True,True,“The last repetition worked” and “The last repetition was successful” repeat the same point.,2026-11-23T21:50:53
+B,wm010,Nikitha,Sravya,False,True,False,"The welcome line is duplicated and appears before Huck asks to be let in, making the dialogue sequence confusing.",2026-11-23T21:52:08
+B,wm011,Nikitha,Sravya,True,True,True,no notes,2026-11-23T21:53:06
+B,wm013,Nikitha,Sravya,True,True,True,no notes,2026-11-23T21:54:31
+B,wm015,Nikitha,Sravya,True,True,True,no notes,2026-11-23T21:55:46
+B,artificial,Nikitha,Sravya,False,False,False,"Both are disconnected word strings, and the edit replaces or omits many of the original words.",2026-11-23T21:57:24
+C,wm007,Nikitha,Sravya,True,True,True,“The last repetition worked” and “The last repetition was successful” repeat the same point.,2026-11-23T21:59:20
+C,wm010,Nikitha,Sravya,True,True,True,no notes,2026-11-23T22:00:57
+C,wm011,Nikitha,Sravya,True,True,True,1. “Then Still” is an awkward transition; “Still” should be lowercase and the extra “Then” is unnecessary.,2026-11-23T22:02:17
+C,wm013,Nikitha,Sravya,False,False,False,"The final paragraph contains the garbled phrase “first ? resided, then” and repeats “His blood ran cold in his veins.”",2026-11-23T22:03:40
+C,wm015,Nikitha,Sravya,True,True,True,no notes,2026-11-23T22:08:02
+C,artificial,Nikitha,Sravya,False,False,False,"The text is a sequence of disconnected words, and the edit replaces or omits many original words.",2026-11-23T22:09:27
