@@ -138,5 +138,14 @@
       "minutes": 2.39,
       "changed_words": 9
     }
-  ]
+  ],
+  "artificial_example": {
+    "note": "LABELED ARTIFICIAL EXAMPLE (random word list); excluded from rates",
+    "start_score": 0.2,
+    "final_score": 0.8,
+    "flagged": true,
+    "usable": false,
+    "minutes": 1.75,
+    "changed_words": 18
+  }
 }

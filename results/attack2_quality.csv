@@ -9,3 +9,4 @@ wm012,1,Sravya,JayaPrakash,True,True,True,"The meaning is preserved, and the pas
 wm013,1,Sravya,JayaPrakash,True,True,True,"The main meaning is preserved, and the passage reads naturally. The dialogue and Utterson's suspicion remain unchanged, with only minor wording differences.",2026-11-13T10:32:00
 wm014,1,Sravya,JayaPrakash,True,False,False,"The main meaning is preserved, but the opening sentence is repeated unnecessarily, making the passage less natural and affecting readability.",2026-11-13T10:33:05
 wm015,1,Sravya,JayaPrakash,True,True,True,"The main meaning is preserved, and the passage is readable. The minor wording changes do not affect the original events or dialogue.",2026-11-13T10:34:17
+artificial,1,Narmada,Sravya,False,True,False,random word list; labeled artificial example,2026-11-24T09:28:58
