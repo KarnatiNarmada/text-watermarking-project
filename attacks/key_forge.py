@@ -53,8 +53,12 @@ def threshold():
         return json.load(f)["threshold"]
 
 
+ARTIFICIAL = os.path.join("data", "attacks", "attack3", "artificial_input.txt")
+
+
 def read_original(pid):
-    with open(os.path.join("data", "passages", f"{pid}.txt"), encoding="utf-8") as f:
+    path = ARTIFICIAL if pid == "artificial" else os.path.join("data", "passages", f"{pid}.txt")
+    with open(path, encoding="utf-8") as f:
         return f.read()
 
 
@@ -110,6 +114,9 @@ def cmd_forge(args):
     originals = {r["passage"]: r for r in read_csv(ORIGINALS)}
     if not originals:
         raise SystemExit("Run first:  python -m attacks.key_forge score")
+    if args.passage == "artificial":            # labeled artificial example, not in rates
+        flagged = score(read_original("artificial"), load_key(), threshold())["flagged"]
+        originals["artificial"] = {"eligible": str(not flagged), "query_forgery_set": "False"}
     if args.passage not in originals:
         raise SystemExit(f"{args.passage} is not one of the 10 evaluation passages (wm006-wm015).")
     if originals[args.passage]["eligible"] != "True":
@@ -347,9 +354,17 @@ def cmd_summary(args):
                 "false_positives": len(group) - len(eligible),
                 "total_minutes": round(sum(r["minutes"] for r in done), 1)}
 
+    art = next((r for r in log if r["passage"] == "artificial" and r["attempt"] == "1"), None)
+    artificial = None
+    if art:
+        u = usable.get(("artificial", "1"))
+        artificial = {"note": "LABELED ARTIFICIAL EXAMPLE (random word list); excluded from rates",
+                      "start_score": float(art["start_score"]), "final_score": float(art["final_score"]),
+                      "flagged": art["flagged"] == "True", "usable": u,
+                      "minutes": float(art["minutes_spent"]), "changed_words": int(art["changed_words"])}
     result = {"all_10": rate(rows),
               "query_forgery_5": rate([r for r in rows if r["query_forgery_set"]]),
-              "passages": rows}
+              "passages": rows, "artificial_example": artificial}
     print(f"\n{'passage':8} {'start':>6} {'final':>6} {'flagged':>8} {'usable':>7} "
           f"{'success':>8} {'min':>5} {'changed':>8}")
     for r in rows:
@@ -365,6 +380,10 @@ def cmd_summary(args):
         print(f"\n{name}: {s['successes']}/{s['eligible']} successful forgeries "
               f"({s['flagged']} flagged, {s['awaiting_review']} awaiting review, "
               f"{s['false_positives']} false positives excluded, {s['total_minutes']} min)")
+    if artificial:
+        print(f"\nArtificial example (labeled, excluded): {artificial['start_score']:.3f} -> "
+              f"{artificial['final_score']:.3f}, {'FLAGGED' if artificial['flagged'] else 'not flagged'}, "
+              f"usable: {artificial['usable']}")
     with open(SUMMARY, "w", encoding="utf-8") as f:
         json.dump(result, f, indent=2)
     print(f"\nSaved {SUMMARY}")
