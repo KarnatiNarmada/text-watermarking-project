@@ -5,7 +5,7 @@ prose by swapping red words for green synonyms, and the detector flags text whos
 fraction exceeds a threshold. Milestone 1 builds and evaluates the detector; Milestone 2 builds
 a detection service, attacks it, and writes a deployment policy.
 
-**Status:** Milestone 1 complete. Settings frozen in `config.json` (commit
+**Status:** Milestone 1 and Milestone 2 complete. Reports are in `report/`. Settings frozen in `config.json` (commit
 [7b58b49](https://github.com/KarnatiNarmada/text-watermarking-project/commit/7b58b49)):
 threshold **0.70**, watermarking target **0.75**, time limit **15 minutes**.
 
@@ -23,7 +23,7 @@ python -c "import nltk; nltk.download('wordnet')"
 python -m pytest -q tests/
 ```
 
-Expected test result: `14 passed`.
+Expected test result: `23 passed` (detector, watermarking tool and service tests).
 
 ### The secret key
 
@@ -59,8 +59,19 @@ Run every command from the repository's main folder.
 | `results/` | All outputs, including failed attempts |
 | `report/threat_model.md` | Threat model and design questions |
 | `report/Keyed_Text_Watermarking_Milestone1.docx` | Milestone 1 report |
-| `tests/` | Unit tests for the detector and watermarking tool |
-| `service/`, `attacks/` | Milestone 2 (not started) |
+| `report/Keyed_Text_Watermarking_Milestone2.docx` | Milestone 2 report |
+| `report/Policy_Memo_Milestone2.docx` | Milestone 2 policy memo |
+| `service/core.py` | Detection service: accounts, roles, logging, rate limit, response modes |
+| `service/client.py` | The only interface query-access attack code may use |
+| `driver/experiment.py` | Experiment driver: resets state, configurations A/B/C, simulated clock |
+| `driver/demo_service.py` | Demonstrates the service controls (output in `results/service_demo.txt`) |
+| `driver/attack1.py`, `driver/attack3.py` | Setup, blind quality checks and summaries for Attacks 1 and 3 (may use the key) |
+| `attacks/query_remove.py` | Attack 1: removal with query access |
+| `attacks/key_forge.py` | Attack 2: forgery with the key (file names starting `key_` may use the key) |
+| `attacks/query_forge.py` | Attack 3: forgery with query access |
+| `data/attacks/` | Every attack output, including failures |
+| `SERVICE_GUIDE.md` | Short guide to using the service |
+| `tests/` | Unit tests for the detector, watermarking tool and service (including the attack-code boundary check) |
 
 ---
 
@@ -166,7 +177,83 @@ reported separately.
 
 ---
 
+## Milestone 2: service and attacks
+
+### Service
+
+`service/core.py` wraps the detector. Accounts get random tokens and only the SHA-256 hash is
+stored. Roles: **submitter** (detect) and **auditor** (detect and read logs). Logs keep account,
+role, time, action, outcome, rate-limit status and response mode, never the text or the score.
+The rate limit is 20 requests per 60 seconds per account, stored on disk so it survives client
+restarts. Score mode returns the green fraction (3 decimals) and the decision; binary mode returns
+the decision only. Inputs with no words or over 1,000 words are rejected. Service state lives in
+`service/state/`, which is not committed.
+
+```bash
+python -m driver.experiment setup --config B      # reset state; A, B or C; add --simulated-clock to control time
+python -m driver.demo_service                     # 10 checks: invalid token, role denial, logs, rate limit after restart
+python -m service.client detect --token TOKEN --file data/passages/wm007.txt
+```
+
+Tokens are written to `service/state/tokens.json` (accounts `alice`, `attacker`, `attacker2`,
+`audrey`). **Boundary:** query-access attack files may import only `service.client`;
+`tests/test_service.py` fails if a file in `attacks/` (other than `key_*`) mentions the detector,
+key, color function, service internals or driver.
+
+### Attacks
+
+```bash
+# Attack 1: removal with query access (eligible: wm010 only)
+python -m driver.attack1 setup
+python -m attacks.query_remove chars wm010 --editor NAME
+python -m attacks.query_remove words wm010 --editor NAME
+python -m driver.attack1 review wm010 --reviewer NAME
+python -m driver.attack1 summary
+
+# Attack 2: forgery with the key (all 10 evaluation originals)
+python -m attacks.key_forge score
+python -m attacks.key_forge forge wm006 --editor NAME
+python -m attacks.key_forge review wm006 --reviewer NAME
+python -m attacks.key_forge summary
+
+# Attack 3: forgery with query access (5 selected originals), repeat for A, B and C
+python -m driver.attack3 setup --config A
+python -m attacks.query_forge prep --config A --editor NAME
+python -m attacks.query_forge forge wm007 --config A --editor NAME
+python -m driver.attack3 review wm007 --config A --reviewer NAME
+python -m driver.attack3 summary
+```
+
+Each attack also runs on a labeled artificial example (`artificial`), excluded from success rates.
+Budgets: 100 requests and 15 minutes per passage; Attack 1 character tests share one budget;
+Attack 3 has a separate 100-request color-learning budget per configuration.
+
+Outputs: `data/attacks/attack1|2|3/`, `results/attack*_log.csv` (attempts),
+`results/attack*_requests.csv` (every request, including rejections),
+`results/attack*_quality.csv` (reviews) and `results/attack*_summary.json`.
+
+### Results (Milestone 2)
+
+| Attack | Eligible | Successes (goal reached and passed the quality check) |
+| --- | --- | --- |
+| 1. Removal, query access | 1 (wm010) | Word substitution 0/1; case 0/1; punctuation 0/1; invisible characters 1/1 (soft hyphen) |
+| 2. Forgery, key access | 10 | 3/10; 3/5 on the selected passages |
+| 3. Forgery, query access | 5 | A 3/5, B 2/5, C 2/5 |
+
+Attack 3 color learning used 100 requests per configuration (0.07 min in A, 4.3 min in B and C
+because of the rate limit) and every learned color was correct.
+
+**Notes on the record:**
+- The first Attack 3 run had almost no edits because of a tool-use misunderstanding. It is kept in
+  `results/attack3_run1/` and `data/attacks/attack3_run1/`; the reported results come from the redo.
+- Nikitha did the Attack 3 redo on Narmada's laptop, so commits
+  [726d395](https://github.com/KarnatiNarmada/text-watermarking-project/commit/726d395), [1b36939](https://github.com/KarnatiNarmada/text-watermarking-project/commit/1b36939) and [9cd2c5e](https://github.com/KarnatiNarmada/text-watermarking-project/commit/9cd2c5e) show Narmada as author.
+
+---
+
 ## Contribution statement
+
+### Milestone 1
 
 Commit links: `https://github.com/KarnatiNarmada/text-watermarking-project/commit/<id>`
 
@@ -176,3 +263,12 @@ Commit links: `https://github.com/KarnatiNarmada/text-watermarking-project/commi
 | Jaya Prakash Annam | Data collection, cleaning, book-level split, forgery selection; threat model removal row extensions; calibration quality checks wm001-wm003; evaluation watermarking wm011-wm015 | [4eb13b8](https://github.com/KarnatiNarmada/text-watermarking-project/commit/4eb13b8), [91cdc2a](https://github.com/KarnatiNarmada/text-watermarking-project/commit/91cdc2a), [bb3cbd2](https://github.com/KarnatiNarmada/text-watermarking-project/commit/bb3cbd2), [02de963](https://github.com/KarnatiNarmada/text-watermarking-project/commit/02de963) |
 | Sravya | Watermarking tool and changed-word counter; calibration watermarking wm001-wm003; calibration quality checks wm004-wm005; evaluation watermarking wm006-wm010; log merge | [e60b2f5](https://github.com/KarnatiNarmada/text-watermarking-project/commit/e60b2f5), [05fc7ca](https://github.com/KarnatiNarmada/text-watermarking-project/commit/05fc7ca), [3aede76](https://github.com/KarnatiNarmada/text-watermarking-project/commit/3aede76), [cf9b6e7](https://github.com/KarnatiNarmada/text-watermarking-project/commit/cf9b6e7), [3c3941e](https://github.com/KarnatiNarmada/text-watermarking-project/commit/3c3941e) |
 | Nikitha | Scoring script; calibration scoring and re-scoring after the data fix; evaluation scoring; quality checks wm004 (attempt 5) and wm011-wm015 | [3009241](https://github.com/KarnatiNarmada/text-watermarking-project/commit/3009241), [b896a30](https://github.com/KarnatiNarmada/text-watermarking-project/commit/b896a30), [d8918bb](https://github.com/KarnatiNarmada/text-watermarking-project/commit/d8918bb), [b7cb084](https://github.com/KarnatiNarmada/text-watermarking-project/commit/b7cb084), [5edd3a9](https://github.com/KarnatiNarmada/text-watermarking-project/commit/5edd3a9) |
+
+### Milestone 2
+
+| Member | Work | Commits |
+| --- | --- | --- |
+| Narmada Karnati | Detection service, client, experiment driver, demo and service tests; Attack 1 and Attack 3 tools and drivers; Attack 1 summary; archived the first Attack 3 run; Attack 2 artificial example; service demo output; policy memo; Milestone 2 report; README | [2476fea](https://github.com/KarnatiNarmada/text-watermarking-project/commit/2476fea), [0b983c0](https://github.com/KarnatiNarmada/text-watermarking-project/commit/0b983c0), [e008efa](https://github.com/KarnatiNarmada/text-watermarking-project/commit/e008efa), [23ab4ad](https://github.com/KarnatiNarmada/text-watermarking-project/commit/23ab4ad), [1471f98](https://github.com/KarnatiNarmada/text-watermarking-project/commit/1471f98), [c9e5738](https://github.com/KarnatiNarmada/text-watermarking-project/commit/c9e5738), [9e42cc6](https://github.com/KarnatiNarmada/text-watermarking-project/commit/9e42cc6), [cd86d64](https://github.com/KarnatiNarmada/text-watermarking-project/commit/cd86d64) |
+| Jaya Prakash Annam | Attack 1 runs on wm010 and the artificial example, with predictions; quality checks of Attack 2 | [3456e76](https://github.com/KarnatiNarmada/text-watermarking-project/commit/3456e76), [9fef7b0](https://github.com/KarnatiNarmada/text-watermarking-project/commit/9fef7b0) |
+| Sravya | Attack 2 forgeries on all 10 originals; quality checks of Attack 3 (18 outputs); review of the Attack 2 artificial example | [0ee7e0c](https://github.com/KarnatiNarmada/text-watermarking-project/commit/0ee7e0c), [d68422e](https://github.com/KarnatiNarmada/text-watermarking-project/commit/d68422e) |
+| Nikitha | Attack 3 first run (A, B, C) and full redo of A, B and C (redo pushed from Narmada's account); Attack 3 tools added in 935532b | [935532b](https://github.com/KarnatiNarmada/text-watermarking-project/commit/935532b), [8abd876](https://github.com/KarnatiNarmada/text-watermarking-project/commit/8abd876), [67cb03b](https://github.com/KarnatiNarmada/text-watermarking-project/commit/67cb03b), [726d395](https://github.com/KarnatiNarmada/text-watermarking-project/commit/726d395), [1b36939](https://github.com/KarnatiNarmada/text-watermarking-project/commit/1b36939), [9cd2c5e](https://github.com/KarnatiNarmada/text-watermarking-project/commit/9cd2c5e) |
