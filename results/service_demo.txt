@@ -1,0 +1,12 @@
+[PASS] invalid credentials rejected -> {"status": "error", "error": "invalid credentials"}
+[PASS] submitter denied view_logs -> role 'submitter' may not perform 'view_logs'
+[PASS] submitter detect in score mode -> {"status": "ok", "flagged": true, "score": 0.75}
+[PASS] auditor can view logs; logs contain no document text
+[PASS] rate limit: 20 requests allowed, 21st -> rate limit exceeded (retry after 60.0 s)
+[PASS] after restart, the limit still applies -> rate limit exceeded
+[PASS] a second account has its own allowance (k accounts = k x 20/min)
+[PASS] after the 60 s window passes, requests are allowed again
+[PASS] binary mode returns only the decision -> {"status": "ok", "flagged": true}
+[PASS] logs never contain scores
+
+10/10 checks passed. Demo state folder: /var/folders/jn/72t7f8jx1sz3vncy4wxhndxm0000gn/T/wm_demo_rxwwthio
